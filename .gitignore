@@ -1,0 +1,47 @@
+# =======================================
+# Computación Gráfica - Proyecto Carreteras
+# =======================================
+
+# --- Archivos temporales de Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+*.tmp
+*.bak
+
+# --- Entornos virtuales ---
+venv/
+env/
+.venv/
+pyvenv.cfg
+
+# --- Datos generados / grandes ---
+/outputs/
+/cache/
+/cache_lima/
+/cache_vias/
+/cache_blocks/
+/data/*.zip
+/data/*.tar
+*.geojson~
+*.csv~
+*.geojson.backup
+*.csv.backup
+
+# Datos grandes o externos
+/data/red_vial_nacional.geojson
+
+
+# --- Archivos del sistema ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Notebooks / temporal ---
+*.ipynb_checkpoints/
+
+# --- Configs personales (VSCode, Jupyter, etc.) ---
+.vscode/
+.idea/
