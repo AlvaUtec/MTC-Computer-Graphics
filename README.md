@@ -43,8 +43,6 @@ Este proyecto tiene como objetivo analizar si las carreteras planas/rectas prese
   - Carpeta `images/` → Imágenes descargadas.  
   - Archivo `outputs/imagenes_meta.csv` → Metadatos limpios y únicos.
 
-## 3. Fases del proyecto  
-
 ### Fase 3 – Preprocesamiento de imágenes (OpenCV)  
 - Carga y normalización de las imágenes descargadas en la Fase 2.  
 - Ajuste de tamaño a resolución uniforme (640×640 px).  
@@ -54,6 +52,24 @@ Este proyecto tiene como objetivo analizar si las carreteras planas/rectas prese
 - Exportación de imágenes procesadas en la carpeta `preprocessed/`.  
 - Salida esperada:  
   - Carpeta `preprocessed/` → imágenes limpias y normalizadas listas para la detección.  
+
+### Fase 4 – Detección de la geometría de la vía  
+
+- Implementación de dos enfoques complementarios para estimar la curvatura de la carretera a partir de las imágenes preprocesadas.  
+- **Opción A – Método clásico:**  
+  - Detección de bordes con `Canny`.  
+  - Extracción de segmentos mediante `HoughLinesP`.  
+  - Cálculo de métricas angulares: número de segmentos, desviación angular media y máxima.  
+- **Opción B – Segmentación (DeepLabv3 ResNet50):**  
+  - Generación de máscara de calzada usando una red preentrenada (`torchvision.models.segmentation.deeplabv3_resnet50`).  
+  - Si no hay cobertura, fallback a segmentación heurística por umbral adaptativo + morfología.  
+  - Cálculo de curvatura media y máxima a partir del esqueleto (`skimage.morphology.skeletonize`).  
+- Ambas salidas se unifican en un único esquema con 2 filas por imagen (una por método) y las columnas:  
+  `imagen, metodo, num_segmentos, ang_dev_media, ang_dev_max, curvatura_media, curvatura_max, num_pixeles_carretera`.  
+- **Salidas:**  
+  - `geometry/curvatura_resultados.csv` → métricas tabulares.  
+  - `geometry/curvatura_resultados.json` → mismo contenido en formato JSON.  
+- Esta fase sienta las bases para correlacionar las métricas de curvatura con la siniestralidad vial en la Fase 5.
 
 ---
 

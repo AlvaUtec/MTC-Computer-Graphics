@@ -1,0 +1,462 @@
+[
+  {
+    "imagen": "PE-16_137.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 173,
+    "ang_dev_media": 0.3236844905728138,
+    "ang_dev_max": 1.1071487177940904,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-16_137.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.07543931983352006,
+    "curvatura_max": 672.0,
+    "num_pixeles_carretera": 111952
+  },
+  {
+    "imagen": "PE-18_54.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 167,
+    "ang_dev_media": 0.12374607107342452,
+    "ang_dev_max": 0.41487229972663675,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-18_54.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.001034381532797701,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 107898
+  },
+  {
+    "imagen": "PE-1NA_1.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 114,
+    "ang_dev_media": 0.10892268547876642,
+    "ang_dev_max": 0.7003657334077253,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-1NA_1.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.14888422383148509,
+    "curvatura_max": 499.0,
+    "num_pixeles_carretera": 42780
+  },
+  {
+    "imagen": "PE-1NA_3.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 112,
+    "ang_dev_media": 0.30497794390897703,
+    "ang_dev_max": 3.121987322732588,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-1NA_3.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.001861103518444947,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 64825
+  },
+  {
+    "imagen": "PE-1NA_4.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 46,
+    "ang_dev_media": 0.17043983367230073,
+    "ang_dev_max": 2.449495511980441,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-1NA_4.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.01114533705514644,
+    "curvatura_max": 39.0,
+    "num_pixeles_carretera": 44792
+  },
+  {
+    "imagen": "PE-1NB_6.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 184,
+    "ang_dev_media": 0.22840814005139168,
+    "ang_dev_max": 2.0400618542206583,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-1NB_6.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0038324105299488466,
+    "curvatura_max": 20.85965004500315,
+    "num_pixeles_carretera": 75860
+  },
+  {
+    "imagen": "PE-1NE_0.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 282,
+    "ang_dev_media": 0.17231700165804997,
+    "ang_dev_max": 1.6980545389913253,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-1NE_0.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0012795248654402555,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 109521
+  },
+  {
+    "imagen": "PE-1NE_28.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 298,
+    "ang_dev_media": 0.08895883425499942,
+    "ang_dev_max": 0.47765720026191305,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-1NE_28.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0028991013280956278,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 106850
+  },
+  {
+    "imagen": "PE-1NJ_73.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 210,
+    "ang_dev_media": 0.10978352376378318,
+    "ang_dev_max": 0.4535976961077717,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-1NJ_73.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0038469748451143157,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 70436
+  },
+  {
+    "imagen": "PE-1N_0.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 531,
+    "ang_dev_media": 0.20607308246648767,
+    "ang_dev_max": 0.9187599659577117,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-1N_0.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0011999237942447638,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 130551
+  },
+  {
+    "imagen": "PE-1N_83.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 482,
+    "ang_dev_media": 0.1923620591425698,
+    "ang_dev_max": 0.939342827855798,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-1N_83.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0006952581297203522,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 126461
+  },
+  {
+    "imagen": "PE-1SJ_32.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 240,
+    "ang_dev_media": 0.1392623339348087,
+    "ang_dev_max": 0.6668767930607107,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-1SJ_32.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.015188050605960419,
+    "curvatura_max": 89.09545442950498,
+    "num_pixeles_carretera": 90462
+  },
+  {
+    "imagen": "PE-1S_0.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 287,
+    "ang_dev_media": 0.13619561213797765,
+    "ang_dev_max": 1.478771823634407,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-1S_0.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0011387354764026791,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 92684
+  },
+  {
+    "imagen": "PE-1S_21.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 255,
+    "ang_dev_media": 0.14278451075525597,
+    "ang_dev_max": 0.8306692242343114,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-1S_21.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.04173840870147513,
+    "curvatura_max": 284.0,
+    "num_pixeles_carretera": 99192
+  },
+  {
+    "imagen": "PE-20A_25.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 174,
+    "ang_dev_media": 0.15232266049512977,
+    "ang_dev_max": 0.7489489890185794,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-20A_25.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.04588762961757093,
+    "curvatura_max": 228.0,
+    "num_pixeles_carretera": 70938
+  },
+  {
+    "imagen": "PE-20B_0.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 159,
+    "ang_dev_media": 0.16433134098346974,
+    "ang_dev_max": 1.175364830229917,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-20B_0.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.003191372452327596,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 70694
+  },
+  {
+    "imagen": "PE-20C_0.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 231,
+    "ang_dev_media": 0.18988382947822346,
+    "ang_dev_max": 0.8086705948310016,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-20C_0.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0009954352850451587,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 112371
+  },
+  {
+    "imagen": "PE-20C_92.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 151,
+    "ang_dev_media": 0.27242710672075293,
+    "ang_dev_max": 3.1130289957510335,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-20C_92.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0016180809782672468,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 81865
+  },
+  {
+    "imagen": "PE-22_81.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 357,
+    "ang_dev_media": 0.16007986001319363,
+    "ang_dev_max": 0.5261493171147862,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-22_81.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0017332180170318758,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 103042
+  },
+  {
+    "imagen": "PE-24A_15.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 229,
+    "ang_dev_media": 0.2605646533921789,
+    "ang_dev_max": 3.1112988936710178,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-24A_15.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0011337541658258908,
+    "curvatura_max": 0.5,
+    "num_pixeles_carretera": 93265
+  },
+  {
+    "imagen": "PE-24_22.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 262,
+    "ang_dev_media": 0.2819524643882438,
+    "ang_dev_max": 2.9987510210476485,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-24_22.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0005767148872489767,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 110107
+  },
+  {
+    "imagen": "PE-30A_254.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 367,
+    "ang_dev_media": 0.1310498260016005,
+    "ang_dev_max": 1.810884641048852,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-30A_254.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.022728966646992026,
+    "curvatura_max": 91.0,
+    "num_pixeles_carretera": 100129
+  },
+  {
+    "imagen": "PE-3N_47.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 625,
+    "ang_dev_media": 0.15018492004944825,
+    "ang_dev_max": 0.7084634322007592,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "PE-3N_47.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  }
+]
