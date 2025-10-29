@@ -43,6 +43,17 @@ Este proyecto tiene como objetivo analizar si las carreteras planas/rectas prese
   - Carpeta `images/` → Imágenes descargadas.  
   - Archivo `outputs/imagenes_meta.csv` → Metadatos limpios y únicos.
 
+## 3. Fases del proyecto  
+
+### Fase 3 – Preprocesamiento de imágenes (OpenCV)  
+- Carga y normalización de las imágenes descargadas en la Fase 2.  
+- Ajuste de tamaño a resolución uniforme (640×640 px).  
+- Conversión a escala de grises y suavizado mediante `GaussianBlur` para reducir ruido.  
+- Extracción de la región de interés (ROI) — parte inferior de la imagen (40–80%) — donde se encuentra la calzada.  
+- Aplicación de aumentos ligeros (contraste/brillo) para mejorar la visibilidad de bordes.  
+- Exportación de imágenes procesadas en la carpeta `preprocessed/`.  
+- Salida esperada:  
+  - Carpeta `preprocessed/` → imágenes limpias y normalizadas listas para la detección.  
 
 ---
 
