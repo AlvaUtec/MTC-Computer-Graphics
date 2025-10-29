@@ -32,6 +32,18 @@ Este proyecto tiene como objetivo analizar si las carreteras planas/rectas prese
   - `outputs/tramos_georreferenciados_LIMA_MTC.geojson` → capa geográfica de los tramos con coordenadas.  
   - `outputs/tramos_georreferenciados_LIMA_MTC.csv` → tabla con latitud, longitud y atributos de los accidentes.
 
+### Fase 2 – Descarga y gestión de imágenes  
+
+- Implementación de un script de descarga paralela de imágenes mediante la API de Google Street View y, como alternativa, la API de mapas estáticos (modo satélite).  
+- Lectura de coordenadas (lat, lon) generadas en la Fase 1 para solicitar imágenes en cada tramo.  
+- Nombres de archivo estandarizados: `{CODIGO_VIA}_{KILOMETRO}.jpg`.  
+- Registro de metadatos asociados (fuente, fecha de descarga, coordenadas, etc.) en `outputs/imagenes_meta.csv`.  
+- Control de duplicados mediante el cálculo de *perceptual hash (pHash)* para eliminar imágenes redundantes (`src/remove_duplicate_images.py`).  
+- Salida esperada:  
+  - Carpeta `images/` → Imágenes descargadas.  
+  - Archivo `outputs/imagenes_meta.csv` → Metadatos limpios y únicos.
+
+
 ---
 
 ## 4. Uso del repositorio  
