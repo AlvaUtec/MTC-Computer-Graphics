@@ -71,6 +71,23 @@ Este proyecto tiene como objetivo analizar si las carreteras planas/rectas prese
   - `geometry/curvatura_resultados.json` → mismo contenido en formato JSON.  
 - Esta fase sienta las bases para correlacionar las métricas de curvatura con la siniestralidad vial en la Fase 5.
 
+### Fase 5 – Clasificación de tramo (Curvo vs Recto)  
+
+- Integración de las métricas obtenidas por ambos métodos (clásico y segmentación) para construir un indicador unificado de curvatura (`curvature_score`).  
+- Ponderación:  
+  - 60% basado en métricas de segmentación (`curvatura_media`, `curvatura_max`).  
+  - 40% basado en métricas angulares del método clásico (`ang_dev_media`, `ang_dev_max`).  
+- Normalización de `curvature_score` a rango [0, 1].  
+- Clasificación en tres categorías:  
+  - **RECTO:** `curvature_score < 0.2`  
+  - **SEMICURVO:** `0.2 ≤ curvature_score < 0.5`  
+  - **CURVO:** `curvature_score ≥ 0.5`  
+- Integración con los datos georreferenciados de los tramos (`tramos_georreferenciados_LIMA_MTC.csv`).  
+- **Salidas:**  
+  - `outputs/tramos_clasificados.geojson` → contiene coordenadas, `curvature_score` y `tipo_tramo`.  
+  - Este archivo puede visualizarse directamente en QGIS para comparar con la red vial o los accidentes.
+
+
 ---
 
 ## 4. Uso del repositorio  
