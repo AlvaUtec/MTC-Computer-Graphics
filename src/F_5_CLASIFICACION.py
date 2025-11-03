@@ -72,7 +72,7 @@ gdf = gpd.GeoDataFrame(
     tramos,
     geometry=gpd.points_from_xy(tramos["lon"], tramos["lat"]),
     crs="EPSG:4326"
-)
+)   
 
 os.makedirs("outputs", exist_ok=True)
 gdf.to_file(OUTPUT_PATH, driver="GeoJSON")
