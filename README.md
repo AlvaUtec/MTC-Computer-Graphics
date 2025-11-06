@@ -87,6 +87,25 @@ Este proyecto tiene como objetivo analizar si las carreteras planas/rectas prese
   - `outputs/tramos_clasificados.geojson` → contiene coordenadas, `curvature_score` y `tipo_tramo`.  
   - Este archivo puede visualizarse directamente en QGIS para comparar con la red vial o los accidentes.
 
+### Fase 6 – Unión espacial con datos de accidentes y análisis estadístico
+
+- Objetivo: Evaluar la hipótesis relacionando la geometría del tramo (`tipo_tramo`, `curvature_score`) con frecuencia y severidad de los accidentes.
+- Principales pasos:
+  - Unir espacialmente cada accidente con el tramo más cercano (`sjoin_nearest`) usando las coordenadas (si las filas de accidentes no tienen lat/lon, se realiza un mapeo previo por `CODIGO_VIA + KILOMETRO` contra `tramos_georreferenciados_LIMA_MTC.csv`).
+  - Calcular métricas agregadas por categoría (`tipo_tramo`): `accidentes_totales`, `fallecidos_totales`, `heridos_totales`, `accidentes_por_tramo`, `fatality_rate`.
+  - Realizar pruebas estadísticas:
+    - Test de independencia χ² entre `tipo_tramo` y fallecimiento.
+    - t-test para comparar `curvature_score` entre accidentes con y sin fallecimiento.
+    - Regresión logística (dependiente: `fallecido_bin`, independientes: `curvature_score`, `is_curvo`, con variables de control opcionales como `hora`, `modalidad`).
+  - Generar visualizaciones: conteos por clase, boxplots `curvature_score` vs fallecido, histogramas y tasas de fatalidad por categoría.
+- Salidas:
+  - `outputs/fase6_metrics_by_tramo.csv` → métricas agregadas por tipo de tramo.
+  - `outputs/fase6_stats.txt` → resultados de pruebas estadísticas y resumen de regresión.
+  - `outputs/fase6_plots.png` → figuras resumen.
+- Observaciones y buenas prácticas:
+  - Verificar la calidad del mapeo accidente→tramo (distancias en metros, número de tramos por clase).
+  - Controlar colinealidad entre `curvature_score` y la variable binaria `is_curvo` al interpretar regresiones.
+  - Las asociaciones detectadas no implican causalidad: es necesario controlar por confusores (hora, tipo de accidente, condiciones, etc.) y revisar sesgos en los datos.
 
 ---
 
