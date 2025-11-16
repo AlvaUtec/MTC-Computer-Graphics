@@ -1,5 +1,5 @@
 # ===============================================
-# FASE 6 — UNIÓN ESPACIAL Y ANÁLISIS ESTADÍSTICO (FIXED)
+# FASE 6 — UNIÓN ESPACIAL Y ANÁLISIS ESTADÍSTICO (ROBUST)
 # ===============================================
 
 import os
@@ -15,6 +15,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 from scipy.stats import chi2_contingency, ttest_ind
 import statsmodels.api as sm
+from shapely import wkt
 
 # ---------------- CONFIG ----------------
 ACC_CSV = "data/accidentes_sutran_2020_2021.csv"   # tu CSV
@@ -43,19 +44,56 @@ def find_column_by_candidates(columns, candidates):
             return cols_norm[cand_n]
     return None
 
-# ---------------- 1) CARGAR ACCIDENTES ----------------
-print("1) Cargando datos...")
+def read_csv_flexible(path):
+    """Intentar leer CSV probando codings y separadores sensiblemente."""
+    # intenta autodetectar separador con engine python (acepta sep=None)
+    for enc in ("utf-8", "latin1", "cp1252"):
+        try:
+            df = pd.read_csv(path, sep=None, engine="python", encoding=enc)
+            return df
+        except Exception:
+            pass
+    # intento final más simple
+    return pd.read_csv(path, encoding="latin1", low_memory=False)
 
+def extract_latlon_from_geometry_column(df, geom_col_name):
+    """Si la columna geom es WKT 'POINT (lon lat)' o similar, extraer lat, lon."""
+    lat_col = "lat"
+    lon_col = "lon"
+    try:
+        # algunos CSV pueden traer geometría como dicts/strings 'POINT (...)'
+        sample = df[geom_col_name].dropna().iloc[0]
+        if isinstance(sample, str):
+            # parse WKT -> shapely
+            geom_series = df[geom_col_name].apply(lambda x: wkt.loads(x) if isinstance(x, str) else None)
+            df[lon_col] = geom_series.apply(lambda g: g.x if g is not None else None)
+            df[lat_col] = geom_series.apply(lambda g: g.y if g is not None else None)
+            return df
+        else:
+            # si ya es geometría (rare cuando venimos de pd.read_csv), intentar convertir a GeoDataFrame
+            try:
+                gdf = gpd.GeoDataFrame(df, geometry=geom_col_name)
+                df[lon_col] = gdf.geometry.x
+                df[lat_col] = gdf.geometry.y
+                return df
+            except Exception:
+                return df
+    except Exception:
+        return df
+
+# ---------------- 1) CARGAR ACCIDENTES ----------------
+print("1) Cargando datos de accidentes...")
+
+# leer con separador ';' por si corresponde (SUTRAN usa ';' muchas veces)
 try:
-    acc = pd.read_csv(ACC_CSV, sep=";")
+    acc = pd.read_csv(ACC_CSV, sep=";", encoding="utf-8", low_memory=False)
 except Exception:
     acc = pd.read_csv(ACC_CSV, sep=";", encoding="latin1", low_memory=False)
 
-# Normalizar encabezados (guardamos mapping original->normalized)
 orig_cols = list(acc.columns)
-norm_map = {c: normalize_col(c) for c in orig_cols}
+print("Encabezados normalizados:", [normalize_col(c) for c in orig_cols])
 
-# Buscar columnas por candidatos (más robusto)
+# identificar columnas críticas (robusto)
 col_codigo = find_column_by_candidates(orig_cols, ["CODIGO_VIA", "CODIGO_V�A", "CODIGO_VÍA", "CODIGO_V", "CODRUTA", "CODVIA"])
 col_km     = find_column_by_candidates(orig_cols, ["KILOMETRO", "KM", "KILOM"])
 col_falle  = find_column_by_candidates(orig_cols, ["FALLEC", "FALLECIDOS", "FALLECIDO"])
@@ -64,9 +102,9 @@ col_hora   = find_column_by_candidates(orig_cols, ["HORA", "HORARIO"])
 col_fecha  = find_column_by_candidates(orig_cols, ["FECHA", "FECHA_CORTE"])
 
 if not all([col_codigo, col_km, col_falle]):
-    raise ValueError(f"No se encontraron columnas necesarias. Revisar encabezados: {orig_cols}")
+    raise ValueError(f"No se encontraron columnas CODIGO_VIA/KILOMETRO/FALLECIDOS en {ACC_CSV}. Encabezados: {orig_cols}")
 
-# Renombrar columnas a nombres estandar internos
+# renombrar a nombres estándar
 acc = acc.rename(columns={
     col_codigo: "CODIGO_VIA",
     col_km: "KILOMETRO",
@@ -76,26 +114,24 @@ acc = acc.rename(columns={
     col_fecha: "FECHA" if col_fecha else "FECHA"
 })
 
-# Convertir numericamente con coerción
+# coerción numérica y limpieza
 acc["KILOMETRO"] = pd.to_numeric(acc["KILOMETRO"], errors="coerce")
 acc["FALLECIDOS"] = pd.to_numeric(acc["FALLECIDOS"], errors="coerce")
 acc["HERIDOS"] = pd.to_numeric(acc["HERIDOS"], errors="coerce")
-
-# Filtrar registros con km válido
 acc = acc[acc["KILOMETRO"].notnull()].copy()
-
-# Llenar NaNs en conteos con 0 e ints seguros
 acc["FALLECIDOS"] = acc["FALLECIDOS"].fillna(0).astype(int)
 acc["HERIDOS"] = acc["HERIDOS"].fillna(0).astype(int)
 acc["FALLECIDO_BIN"] = acc["FALLECIDOS"].apply(lambda x: 1 if x > 0 else 0)
 
-# ---------------- 2) CARGAR TRAMOS ----------------
-print("2) Cargando tramos clasificados...")
+print(f"Accidentes con km válido: {len(acc)}")
+
+# ---------------- 2) CARGAR TRAMOS CLASIFICADOS (geojson) ----------------
+print("2) Cargando tramos clasificados (GeoJSON)...")
 tramos = gpd.read_file(TRAMOS_GEOJSON)
 required_cols = ["tipo_tramo", "curvature_score", "geometry"]
 for c in required_cols:
     if c not in tramos.columns:
-        raise ValueError(f"El GeoJSON de tramos debe contener '{c}'")
+        raise ValueError(f"El GeoJSON de tramos debe contener '{c}'. Columnas encontradas: {list(tramos.columns)}")
 
 tramos = tramos.to_crs(epsg=4326)
 
@@ -103,27 +139,85 @@ tramos = tramos.to_crs(epsg=4326)
 print("3) Georreferenciando accidentes (lat/lon o mapping por COD+KM)...")
 
 if ("lat" in acc.columns and "lon" in acc.columns) or ("LAT" in acc.columns and "LON" in acc.columns):
-    # soportar mayúsculas
+    # si ya vienen lat/lon en accidentes
     if "lat" not in acc.columns and "LAT" in acc.columns:
         acc = acc.rename(columns={"LAT":"lat", "LON":"lon"})
     acc_gdf = gpd.GeoDataFrame(acc, geometry=gpd.points_from_xy(acc["lon"], acc["lat"]), crs="EPSG:4326")
+    print(" - Usando lat/lon presentes en el CSV de accidentes.")
 else:
-    # usar tramos georreferenciados para mapear por CODIGO_VIA + KILOMETRO
+    # fallback: usar archivo de tramos georreferenciados para mapear CODIGO_VIA + KILOMETRO -> lat/lon
     if not os.path.exists(TRAMOS_GEOREF_CSV):
         raise FileNotFoundError(f"No hay lat/lon en accidentes y falta {TRAMOS_GEOREF_CSV}")
-    geo_ref = pd.read_csv(TRAMOS_GEOREF_CSV)
-    # Normalizar nombres de geo_ref
+    print(f" - Leyendo tramos georreferenciados desde {TRAMOS_GEOREF_CSV} (intento flexible)...")
+    geo_ref = read_csv_flexible(TRAMOS_GEOREF_CSV)
+
+    # Normalizar nombres dict
     geo_ref_cols = {normalize_col(c): c for c in geo_ref.columns}
-    # Buscar candidatos para código y km y lat/lon
-    cod_col = geo_ref_cols.get(normalize_col("CODIGO_VIA")) or geo_ref_cols.get(normalize_col("CODIGO_VÍA")) or geo_ref_cols.get(normalize_col("CODRUTA"))
-    km_col  = geo_ref_cols.get(normalize_col("KILOMETRO")) or geo_ref_cols.get(normalize_col("KM"))
-    lat_col = geo_ref_cols.get(normalize_col("LAT")) or geo_ref_cols.get(normalize_col("Y")) or geo_ref_cols.get(normalize_col("LATITUD"))
-    lon_col = geo_ref_cols.get(normalize_col("LON")) or geo_ref_cols.get(normalize_col("X")) or geo_ref_cols.get(normalize_col("LONGITUD"))
+
+    # Posibles candidatos para cada campo
+    cod_candidates = ["CODIGO_VIA","CODIGO_VIA","CODIGO_V�A","CODIGO_VÍA","CODRUTA","CODVIA","REF","CODIGO"]
+    km_candidates  = ["KILOMETRO","KM","KILOM","K_M","K"]
+    lat_candidates = ["LAT","LATITUD","Y","Y_COORD","LATITUDE"]
+    lon_candidates = ["LON","LONG","LONGITUD","X","X_COORD","LONGITUDE"]
+
+    cod_col = None
+    km_col = None
+    lat_col = None
+    lon_col = None
+    geom_col = None
+
+    for cand in cod_candidates:
+        if normalize_col(cand) in geo_ref_cols:
+            cod_col = geo_ref_cols[normalize_col(cand)]; break
+    for cand in km_candidates:
+        if normalize_col(cand) in geo_ref_cols:
+            km_col = geo_ref_cols[normalize_col(cand)]; break
+    for cand in lat_candidates:
+        if normalize_col(cand) in geo_ref_cols:
+            lat_col = geo_ref_cols[normalize_col(cand)]; break
+    for cand in lon_candidates:
+        if normalize_col(cand) in geo_ref_cols:
+            lon_col = geo_ref_cols[normalize_col(cand)]; break
+    # detectar columna geometry si existe (WKT o similar)
+    for c in geo_ref.columns:
+        if normalize_col(c) == "GEOMETRY" or normalize_col(c).startswith("POINT") or "GEOM" in normalize_col(c):
+            geom_col = c
+            break
+
+    # Si hay columna geometry y no hay lat/lon, intentar extraer
+    if geom_col is not None and (lat_col is None or lon_col is None):
+        print(f"   - Se encontró columna '{geom_col}' en tramos, intentando extraer lat/lon desde geometría...")
+        geo_ref = extract_latlon_from_geometry_column(geo_ref, geom_col)
+        # actualizar mapa de columnas
+        geo_ref_cols = {normalize_col(c): c for c in geo_ref.columns}
+        if normalize_col("LAT") in geo_ref_cols:
+            lat_col = geo_ref_cols[normalize_col("LAT")]
+        if normalize_col("LON") in geo_ref_cols:
+            lon_col = geo_ref_cols[normalize_col("LON")]
+
+    # Si no encontramos lat/lon todavía, buscar X/Y alternativas
+    if lat_col is None or lon_col is None:
+        maybe_x = geo_ref_cols.get(normalize_col("X")) or geo_ref_cols.get(normalize_col("LONGITUD")) or geo_ref_cols.get(normalize_col("LONG"))
+        maybe_y = geo_ref_cols.get(normalize_col("Y")) or geo_ref_cols.get(normalize_col("LATITUD")) or geo_ref_cols.get(normalize_col("LAT"))
+        if maybe_x and maybe_y:
+            lon_col = maybe_x
+            lat_col = maybe_y
+
+    # Diagnóstico final
+    print("   - Columnas detectadas en tramos georef:")
+    print(f"       codigo: {cod_col}, km: {km_col}, lat: {lat_col}, lon: {lon_col}, geom: {geom_col}")
+
     if not all([cod_col, km_col, lat_col, lon_col]):
-        raise ValueError("El archivo de tramos georreferenciados no contiene columnas COD/KM/LAT/LON esperadas.")
-    # renombrar para merge
+        raise ValueError("El archivo de tramos georreferenciados no contiene columnas COD/KM/LAT/LON esperadas. "
+                         f"Columnas disponibles: {list(geo_ref.columns)}")
+
+    # renombrar columnas para merge
     geo_ref = geo_ref.rename(columns={cod_col:"CODIGO_VIA", km_col:"KILOMETRO", lat_col:"lat", lon_col:"lon"})
     geo_ref["KILOMETRO"] = pd.to_numeric(geo_ref["KILOMETRO"], errors="coerce")
+    # opcional: normalizar CODIGO_VIA string (remover espacios)
+    geo_ref["CODIGO_VIA"] = geo_ref["CODIGO_VIA"].astype(str).str.strip()
+
+    # merge
     acc = acc.merge(geo_ref[["CODIGO_VIA","KILOMETRO","lat","lon"]], on=["CODIGO_VIA","KILOMETRO"], how="left")
     n_mapped = acc["lat"].notnull().sum()
     print(f"   mapeados {n_mapped} accidentes con coordenadas desde tramos.")
@@ -132,9 +226,7 @@ else:
 
 # ---------------- 4) JOIN ESPACIAL NEAREST ----------------
 print("4) Ejecutando sjoin_nearest (accidente -> tramo más cercano)...")
-# sjoin_nearest returns index_right pointing into tramos
 joined = gpd.sjoin_nearest(acc_gdf, tramos[["tipo_tramo","curvature_score","geometry"]], how="left", distance_col="dist_deg")
-# dist_deg is in degrees because CRS is 4326; compute metric distances properly below
 
 # Reproyectar a UTM (métrico) para medición precisa
 acc_utm = acc_gdf.to_crs(epsg=32718)
@@ -142,24 +234,20 @@ tramos_utm = tramos.to_crs(epsg=32718)
 
 # Calcular distancia en metros al tramo matched usando index_right
 dist_m = []
-# join keeps original index from acc_gdf in joined.index (may be non sequential)
 for idx, row in joined.iterrows():
     idx_right = row.get("index_right", None)
     if pd.isna(idx_right):
         dist_m.append(np.nan)
     else:
-        # acc point is at index = idx (the joined row's index corresponds to acc_gdf original index)
         try:
             p_acc = acc_utm.loc[idx].geometry
         except KeyError:
-            # fallback: use geometry from joined row
             p_acc = row.geometry.to_crs(epsg=32718)
         try:
             p_tramo = tramos_utm.loc[int(idx_right)].geometry
             dist_m.append(p_acc.distance(p_tramo))
         except Exception:
             dist_m.append(np.nan)
-
 joined["dist_meters"] = dist_m
 
 # ---------------- 5) MÉTRICAS AGREGADAS POR TIPO ----------------
@@ -182,7 +270,6 @@ for tipo in joined["tipo_tramo"].unique():
     })
 
 metrics = pd.DataFrame(rows)
-# número de tramos por tipo (para normalizar)
 n_tramos_by_type = tramos.groupby("tipo_tramo").size().rename("n_tramos").reset_index()
 metrics = metrics.merge(n_tramos_by_type, on="tipo_tramo", how="left")
 metrics["accidentes_por_tramo"] = metrics["accidentes_totales"] / metrics["n_tramos"].replace(0, np.nan)
@@ -202,10 +289,8 @@ if len(falle) >= 2 and len(no_falle) >= 2:
 else:
     t_stat, p_t = np.nan, np.nan
 
-# Regresión logística simple: curvature_score + is_curvo
 df_log = joined_valid.copy()
 df_log["is_curvo"] = (df_log["tipo_tramo"] == "CURVO").astype(int)
-# hour: extraer si existe HORA
 if "HORA" in df_log.columns:
     def parse_hour(h):
         try:
@@ -266,3 +351,4 @@ print("\n✅ Fase 6 completada correctamente.")
 print("   - outputs/fase6_metrics_by_tramo.csv")
 print("   - outputs/fase6_stats.txt")
 print("   - outputs/fase6_plots.png")
+# ===============================================
