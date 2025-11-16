@@ -1,99 +1,254 @@
 # ===============================================
-# FASE 2 — Descarga paralela de imágenes (Street View / Satélite)
+# FASE 2 — DESCARGA ULTRA ROBUSTA DE IMÁGENES (Timeout 20s)
+# Sin dummies — 100% imágenes reales o "failed"
 # ===============================================
 
-import os
-import yaml
+import os, yaml, math, json, signal
 import pandas as pd
 import requests
-from tqdm import tqdm
 from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from tqdm import tqdm
+from PIL import Image
+from io import BytesIO
+import numpy as np
+import osmnx as ox
+from shapely.geometry import Point
 
-# ---------- 1️⃣ CARGAR CONFIGURACIÓN ----------
-with open("config.yaml", "r", encoding="utf-8") as f:
+
+# ======================================================
+#   TIMEOUT GLOBAL DE 20s PARA CUALQUIER OPERACIÓN LENTA
+# ======================================================
+class TimeoutException(Exception):
+    pass
+
+def timeout_handler(signum, frame):
+    raise TimeoutException("Timeout!")
+
+signal.signal(signal.SIGALRM, timeout_handler)
+
+
+# -----------------------------
+# Configuración de paths
+# -----------------------------
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+CFG_PATH = os.path.join(ROOT, "config.yaml")
+
+with open(CFG_PATH, "r", encoding="utf-8") as f:
     config = yaml.safe_load(f)
 
-DATA_PATH = config["data_path"]
-IMAGES_DIR = config["images_dir"]
-META_PATH = config["metadata_path"]
-API_KEY = config["google_api_key"]
+DATA_PATH = os.path.join(ROOT, config.get("data_path", "outputs/tramos_georreferenciados_LIMA_MTC.csv"))
+IMAGES_DIR = os.path.join(ROOT, config.get("images_dir", "images"))
+META_PATH = os.path.join(ROOT, config.get("metadata_path", "outputs/imagenes_meta.csv"))
+
+GOOGLE_KEY = config.get("google_api_key", None)
+MAPBOX_KEY = config.get("mapbox_key", None)
+
+params = config.get("download", {})
+IMG_SIZE = params.get("image_size", "640x640")
+WORKERS = int(params.get("parallel_workers", 12))
 
 os.makedirs(IMAGES_DIR, exist_ok=True)
+os.makedirs(os.path.dirname(META_PATH), exist_ok=True)
 
-params = config["download"]
-IMG_SIZE = params.get("image_size", "640x640")
-FOV = params.get("streetview_fov", 90)
-HEADING = params.get("heading", 0)
-PITCH = params.get("pitch", 0)
-WORKERS = params.get("parallel_workers", 8)
 
-# ---------- 2️⃣ CARGAR COORDENADAS ----------
-df = pd.read_csv(DATA_PATH)
-df = df[df["lat"].notnull() & df["lon"].notnull()].reset_index(drop=True)
-print(f"📍 Coordenadas válidas: {len(df)}")
-metadata = []
+# ======================================================
+#           Funciones de validación
+# ======================================================
+def validar_imagen(content, min_kb=15):
+    if content is None or len(content) < min_kb * 1024:
+        return False
+    try:
+        img = Image.open(BytesIO(content))
+        img.verify()
+    except Exception:
+        return False
+    return True
 
-# ---------- 3️⃣ FUNCIONES AUXILIARES ----------
-def download_image(row):
-    cod_via = str(row["CODIGO_VÍA"]).replace("/", "-")
-    km = int(row["KILOMETRO"])
-    lat, lon = row["lat"], row["lon"]
 
-    filename = os.path.join(IMAGES_DIR, f"{cod_via}_{km}.jpg")
-    if os.path.exists(filename):
-        return None  # ya descargado
+def save_image(content, path):
+    with open(path, "wb") as f:
+        f.write(content)
 
-    # Intento 1: Street View
-    url_sv = (
-        f"https://maps.googleapis.com/maps/api/streetview?"
-        f"size={IMG_SIZE}&location={lat},{lon}"
-        f"&heading={HEADING}&pitch={PITCH}&fov={FOV}&key={API_KEY}"
-    )
-    r = requests.get(url_sv)
-    if r.status_code == 200 and len(r.content) > 10000:
-        with open(filename, "wb") as f:
-            f.write(r.content)
-        source = "streetview"
-    else:
-        # Intento 2: Satélite
-        url_sat = (
-            f"https://maps.googleapis.com/maps/api/staticmap?"
-            f"center={lat},{lon}&zoom=18&size={IMG_SIZE}&maptype=satellite&key={API_KEY}"
+
+# ======================================================
+#   Offsets y headings para intentar capturar la vía
+# ======================================================
+OFFSETS = [
+    (0, 0),
+    (5, 0), (-5, 0), (0, 5), (0, -5),
+    (12, 12), (-12, -12), (12, -12), (-12, 12),
+    (25, 0), (-25, 0), (0, 25), (0, -25),
+    (50, 50), (-50, -50), (50, -50), (-50, 50)
+]
+
+HEADINGS = [0, 45, 90, 135, 180, 225, 270, 315]
+
+
+# ======================================================
+#        Descarga con StreetView (Google)
+# ======================================================
+def try_streetview(lat, lon, heading=0):
+    if not GOOGLE_KEY:
+        return None, None
+    try:
+        url = (
+            f"https://maps.googleapis.com/maps/api/streetview?"
+            f"size={IMG_SIZE}&location={lat},{lon}&heading={heading}&pitch=0&fov=90&key={GOOGLE_KEY}"
         )
-        r = requests.get(url_sat)
-        if r.status_code == 200 and len(r.content) > 10000:
-            with open(filename, "wb") as f:
-                f.write(r.content)
-            source = "satellite"
-        else:
-            source = "none"
+        r = requests.get(url, timeout=10)
+        if r.status_code == 200 and validar_imagen(r.content):
+            return r.content, "streetview"
+    except Exception:
+        return None, None
+    return None, None
 
-    return {
-        "codigo_via": cod_via,
-        "kilometro": km,
-        "lat": lat,
-        "lon": lon,
-        "source": source,
-        "fecha_descarga": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "filename": os.path.basename(filename),
-    }
 
-# ---------- 4️⃣ DESCARGA EN PARALELO ----------
-print(f"⚙️ Iniciando descarga con {WORKERS} hilos...")
+# ======================================================
+#    Google Satellite (fallback)
+# ======================================================
+def try_satellite(lat, lon):
+    if not GOOGLE_KEY:
+        return None, None
 
-with ThreadPoolExecutor(max_workers=WORKERS) as executor:
-    futures = [executor.submit(download_image, row) for _, row in df.iterrows()]
-    for future in tqdm(as_completed(futures), total=len(futures), desc="🛰️ Descargando imágenes"):
-        result = future.result()
-        if result:
-            metadata.append(result)
+    for zoom in [20, 19, 18, 17, 16]:
+        try:
+            url = (
+                f"https://maps.googleapis.com/maps/api/staticmap?"
+                f"center={lat},{lon}&zoom={zoom}&size={IMG_SIZE}&maptype=satellite&key={GOOGLE_KEY}"
+            )
+            r = requests.get(url, timeout=10)
+            if r.status_code == 200 and validar_imagen(r.content, min_kb=10):
+                return r.content, "satellite_google"
+        except:
+            continue
+    return None, None
 
-# ---------- 5️⃣ GUARDAR METADATA ----------
-meta_df = pd.DataFrame(metadata)
-meta_df.to_csv(META_PATH, index=False, encoding="utf-8")
 
-print(f"\n✅ Descarga completada: {len(meta_df)} imágenes guardadas.")
-print(f"🗂️ Metadata: {META_PATH}")
-print(f"📸 Carpeta de imágenes: {IMAGES_DIR}")
+# ======================================================
+#       Mapbox Satellite (último recurso)
+# ======================================================
+def try_mapbox(lat, lon):
+    if not MAPBOX_KEY:
+        return None, None
+
+    for zoom in [20, 19, 18, 17]:
+        try:
+            url = (
+                f"https://api.mapbox.com/styles/v1/mapbox/satellite-v9/static/"
+                f"{lon},{lat},{zoom}/640x640?access_token={MAPBOX_KEY}"
+            )
+            r = requests.get(url, timeout=10)
+            if r.status_code == 200 and validar_imagen(r.content, min_kb=10):
+                return r.content, "satellite_mapbox"
+        except:
+            continue
+    return None, None
+
+
+# ======================================================
+#       OSMnx Snap — con timeout de 20s
+# ======================================================
+def snap_osmnx(lat, lon):
+    signal.alarm(20)  # timeout estricto de 20s
+    try:
+        G = ox.graph_from_point((lat, lon), dist=300, network_type="drive")
+        nearest = ox.nearest_nodes(G, lon, lat)
+        x, y = G.nodes[nearest]["x"], G.nodes[nearest]["y"]
+        signal.alarm(0)
+        return y, x
+    except TimeoutException:
+        signal.alarm(0)
+        return None, None
+    except:
+        signal.alarm(0)
+        return None, None
+
+
+# ======================================================
+#             DATASET A PROCESAR
+# ======================================================
+df = pd.read_csv(DATA_PATH)
+df = df[df["lat"].notnull() & df["lon"].notnull()].copy()
+
+# deduplicación por carretera+km
+dedupe_cols = [c for c in df.columns if "CODIGO_V�A" in c.upper()][0], [c for c in df.columns if "KILOMETRO" in c.upper()][0]
+df_pairs = df.drop_duplicates(subset=list(dedupe_cols)).reset_index(drop=True)
+
+print(f"🌍 Total puntos únicos a procesar: {len(df_pairs)}")
+
+
+# ======================================================
+#        PROCESAMIENTO PRINCIPAL POR FILA
+# ======================================================
+def process_row(row):
+    lat = row["lat"]
+    lon = row["lon"]
+    cod = row[dedupe_cols[0]]
+    km = row[dedupe_cols[1]]
+
+    filename = f"{cod}_{km}.jpg".replace("/", "-")
+    outpath = os.path.join(IMAGES_DIR, filename)
+
+    if os.path.exists(outpath):
+        return {"filename": filename, "source": "exists"}
+
+    # 1 — StreetView directo + offsets + headings
+    for dx, dy in OFFSETS:
+        lat2 = lat + (dy / 111111)
+        lon2 = lon + (dx / (111111 * math.cos(math.radians(lat))))
+
+        for hd in HEADINGS:
+            img, src = try_streetview(lat2, lon2, hd)
+            if img:
+                save_image(img, outpath)
+                return {"filename": filename, "source": src}
+
+    # 2 — Satélite Google
+    img, src = try_satellite(lat, lon)
+    if img:
+        save_image(img, outpath)
+        return {"filename": filename, "source": src}
+
+    # 3 — OSMnx snap a la carretera
+    lat_r, lon_r = snap_osmnx(lat, lon)
+    if lat_r:
+        # StreetView sobre carretera
+        for hd in HEADINGS:
+            img, src = try_streetview(lat_r, lon_r, hd)
+            if img:
+                save_image(img, outpath)
+                return {"filename": filename, "source": src}
+
+        # Satélite sobre carretera
+        img, src = try_satellite(lat_r, lon_r)
+        if img:
+            save_image(img, outpath)
+            return {"filename": filename, "source": src}
+
+    # 4 — Mapbox satélite (última opción)
+    img, src = try_mapbox(lat, lon)
+    if img:
+        save_image(img, outpath)
+        return {"filename": filename, "source": src}
+
+    return {"filename": filename, "source": "failed"}
+
+
+# ======================================================
+#   DESCARGA PARALELA
+# ======================================================
+results = []
+with ThreadPoolExecutor(max_workers=WORKERS) as ex:
+    futures = {ex.submit(process_row, row): idx for idx, row in df_pairs.iterrows()}
+    for fut in tqdm(as_completed(futures), total=len(futures), desc="Descargando imágenes"):
+        try:
+            results.append(fut.result())
+        except Exception:
+            results.append({"filename": None, "source": "error"})
+
+
+pd.DataFrame(results).to_csv(META_PATH, index=False)
+print("✅ Descarga completada.")
+print(f"📄 Metadata guardada en: {META_PATH}")
 # ===============================================

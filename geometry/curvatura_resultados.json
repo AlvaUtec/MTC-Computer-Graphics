@@ -1,5 +1,4485 @@
 [
   {
+    "imagen": "NA_0.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 104,
+    "ang_dev_media": 0.5242196965793549,
+    "ang_dev_max": 3.141592653589793,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_0.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0036739697880071227,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 70971
+  },
+  {
+    "imagen": "NA_1.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 191,
+    "ang_dev_media": 0.13810237913060175,
+    "ang_dev_max": 1.6951513213416582,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_1.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0017343476752406768,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 76185
+  },
+  {
+    "imagen": "NA_10.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 101,
+    "ang_dev_media": 0.1308946785622086,
+    "ang_dev_max": 0.6015813452436904,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_10.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.04355330636605019,
+    "curvatura_max": 212.0,
+    "num_pixeles_carretera": 71720
+  },
+  {
+    "imagen": "NA_100.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 139,
+    "ang_dev_media": 0.22715106107267063,
+    "ang_dev_max": 1.1186665330563388,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_100.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0017969122912641084,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 78273
+  },
+  {
+    "imagen": "NA_101.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 124,
+    "ang_dev_media": 0.10503710896940702,
+    "ang_dev_max": 0.3667540773016662,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_101.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0016644607220741602,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 68713
+  },
+  {
+    "imagen": "NA_102.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 102,
+    "ang_dev_media": 0.07465028185992476,
+    "ang_dev_max": 0.26720898665786974,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_102.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.005209849259066207,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 52770
+  },
+  {
+    "imagen": "NA_103.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 413,
+    "ang_dev_media": 0.2120465518458562,
+    "ang_dev_max": 1.0912770348023004,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_103.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0014135161430992047,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 119943
+  },
+  {
+    "imagen": "NA_104.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 105,
+    "ang_dev_media": 0.20864217048044112,
+    "ang_dev_max": 3.101453581544061,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_104.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.2860103496092264,
+    "curvatura_max": 440.0,
+    "num_pixeles_carretera": 77647
+  },
+  {
+    "imagen": "NA_105.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 325,
+    "ang_dev_media": 0.23285556409812533,
+    "ang_dev_max": 1.6999188656729842,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_105.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.009152353589934357,
+    "curvatura_max": 52.32590180780451,
+    "num_pixeles_carretera": 111172
+  },
+  {
+    "imagen": "NA_106.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 19,
+    "ang_dev_media": 0.3009699987736105,
+    "ang_dev_max": 0.9569894576085218,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_106.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.8411363581402906,
+    "curvatura_max": 318.9051583151329,
+    "num_pixeles_carretera": 37884
+  },
+  {
+    "imagen": "NA_107.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 50,
+    "ang_dev_media": 0.14171638760775776,
+    "ang_dev_max": 0.6435011087932843,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_107.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0035477661567328727,
+    "curvatura_max": 1.1490485194281397,
+    "num_pixeles_carretera": 55300
+  },
+  {
+    "imagen": "NA_108.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 57,
+    "ang_dev_media": 0.29113991531140854,
+    "ang_dev_max": 0.9955458759442903,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_108.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0393476746817894,
+    "curvatura_max": 161.22034611053283,
+    "num_pixeles_carretera": 59350
+  },
+  {
+    "imagen": "NA_109.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 238,
+    "ang_dev_media": 0.15689586488766272,
+    "ang_dev_max": 0.9440534255838493,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_109.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0012770357819527078,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 107573
+  },
+  {
+    "imagen": "NA_11.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 222,
+    "ang_dev_media": 0.26633220373316785,
+    "ang_dev_max": 1.359435613899377,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_11.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.002050876549462926,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 74300
+  },
+  {
+    "imagen": "NA_110.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 35,
+    "ang_dev_media": 0.05946247608897821,
+    "ang_dev_max": 0.21187748120570538,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_110.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.00781995795215894,
+    "curvatura_max": 25.45584412271571,
+    "num_pixeles_carretera": 61242
+  },
+  {
+    "imagen": "NA_111.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 23,
+    "ang_dev_media": 0.06188743112444128,
+    "ang_dev_max": 0.17478933617532721,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_111.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0061042416715155244,
+    "curvatura_max": 7.071067811865475,
+    "num_pixeles_carretera": 65324
+  },
+  {
+    "imagen": "NA_112.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 209,
+    "ang_dev_media": 0.08550612406564809,
+    "ang_dev_max": 0.41749437606093354,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_112.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.012866015094635834,
+    "curvatura_max": 45.25483399593904,
+    "num_pixeles_carretera": 84154
+  },
+  {
+    "imagen": "NA_113.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 23,
+    "ang_dev_media": 0.3405643523852018,
+    "ang_dev_max": 1.1541728496368364,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_113.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.17542333621902237,
+    "curvatura_max": 224.15284963613556,
+    "num_pixeles_carretera": 46743
+  },
+  {
+    "imagen": "NA_114.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 311,
+    "ang_dev_media": 0.14378424135367524,
+    "ang_dev_max": 0.8270407424960364,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_114.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.030088378788249714,
+    "curvatura_max": 190.5,
+    "num_pixeles_carretera": 102229
+  },
+  {
+    "imagen": "NA_115.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 33,
+    "ang_dev_media": 0.28216890108575315,
+    "ang_dev_max": 1.6044147646631828,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_115.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.14033714253081098,
+    "curvatura_max": 267.0,
+    "num_pixeles_carretera": 32794
+  },
+  {
+    "imagen": "NA_116.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 62,
+    "ang_dev_media": 0.2167841516964953,
+    "ang_dev_max": 1.879447193871762,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_116.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.011658645117509902,
+    "curvatura_max": 48.20962559489546,
+    "num_pixeles_carretera": 55050
+  },
+  {
+    "imagen": "NA_117.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 17,
+    "ang_dev_media": 0.34863322158717014,
+    "ang_dev_max": 0.9778035937925829,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_117.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0069040421680936085,
+    "curvatura_max": 12.020815280171307,
+    "num_pixeles_carretera": 38701
+  },
+  {
+    "imagen": "NA_118.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 54,
+    "ang_dev_media": 0.4961004183046005,
+    "ang_dev_max": 3.1272051572008674,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_118.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0644723730791109,
+    "curvatura_max": 270.0,
+    "num_pixeles_carretera": 48734
+  },
+  {
+    "imagen": "NA_119.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 18,
+    "ang_dev_media": 0.2531924910695366,
+    "ang_dev_max": 1.7114542246603204,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_119.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.00671313398289949,
+    "curvatura_max": 35.25,
+    "num_pixeles_carretera": 73367
+  },
+  {
+    "imagen": "NA_12.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 267,
+    "ang_dev_media": 0.14021580912263665,
+    "ang_dev_max": 0.9332914107595913,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_12.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.21038778121837698,
+    "curvatura_max": 635.0,
+    "num_pixeles_carretera": 104796
+  },
+  {
+    "imagen": "NA_120.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 51,
+    "ang_dev_media": 0.3929606838186768,
+    "ang_dev_max": 1.9048919330357634,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_120.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.09022971804233437,
+    "curvatura_max": 293.0,
+    "num_pixeles_carretera": 58040
+  },
+  {
+    "imagen": "NA_121.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 67,
+    "ang_dev_media": 0.39076003003865734,
+    "ang_dev_max": 1.3314352275010402,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_121.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.01485759319890235,
+    "curvatura_max": 32.17335854398791,
+    "num_pixeles_carretera": 63887
+  },
+  {
+    "imagen": "NA_122.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 361,
+    "ang_dev_media": 0.2189743324087567,
+    "ang_dev_max": 1.306626162214238,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_122.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_123.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 12,
+    "ang_dev_media": 0.32444234056102944,
+    "ang_dev_max": 0.9929137498605272,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_123.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0038795724332380994,
+    "curvatura_max": 1.4310835055998654,
+    "num_pixeles_carretera": 44926
+  },
+  {
+    "imagen": "NA_124.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 56,
+    "ang_dev_media": 0.36996437390762454,
+    "ang_dev_max": 2.503118163202462,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_124.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.040230834225567134,
+    "curvatura_max": 114.0,
+    "num_pixeles_carretera": 54530
+  },
+  {
+    "imagen": "NA_125.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 43,
+    "ang_dev_media": 0.11696920178772618,
+    "ang_dev_max": 1.027151031261691,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_125.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.024133576468747742,
+    "curvatura_max": 24.74873734152916,
+    "num_pixeles_carretera": 46055
+  },
+  {
+    "imagen": "NA_126.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 54,
+    "ang_dev_media": 0.24630249644372362,
+    "ang_dev_max": 1.1899408943278003,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_126.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0027848044032289495,
+    "curvatura_max": 2.681348914259388,
+    "num_pixeles_carretera": 51481
+  },
+  {
+    "imagen": "NA_127.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 29,
+    "ang_dev_media": 0.2456044277295333,
+    "ang_dev_max": 0.9090817508366253,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_127.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.022074056637404423,
+    "curvatura_max": 110.30865786510141,
+    "num_pixeles_carretera": 52461
+  },
+  {
+    "imagen": "NA_128.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 259,
+    "ang_dev_media": 0.3233104613160557,
+    "ang_dev_max": 1.2384306453711798,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_128.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0032940648049940248,
+    "curvatura_max": 17.324116139070412,
+    "num_pixeles_carretera": 111549
+  },
+  {
+    "imagen": "NA_129.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 175,
+    "ang_dev_media": 0.21257629303776204,
+    "ang_dev_max": 1.6585223964867435,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_129.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.17339905961366198,
+    "curvatura_max": 552.0,
+    "num_pixeles_carretera": 67504
+  },
+  {
+    "imagen": "NA_13.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 190,
+    "ang_dev_media": 0.18783897896307128,
+    "ang_dev_max": 1.5899022819133375,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_13.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0015942942046717771,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 62136
+  },
+  {
+    "imagen": "NA_130.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 380,
+    "ang_dev_media": 0.1658552536430332,
+    "ang_dev_max": 0.6724785026448457,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_130.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.00660689806562575,
+    "curvatura_max": 16.97056274847714,
+    "num_pixeles_carretera": 107072
+  },
+  {
+    "imagen": "NA_131.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 211,
+    "ang_dev_media": 0.2115680470630954,
+    "ang_dev_max": 1.0095361718525986,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_131.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.3860895379544531,
+    "curvatura_max": 583.0,
+    "num_pixeles_carretera": 65601
+  },
+  {
+    "imagen": "NA_132.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 218,
+    "ang_dev_media": 0.24855753803478703,
+    "ang_dev_max": 1.309716140583328,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_132.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0011858417766360302,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 96874
+  },
+  {
+    "imagen": "NA_133.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 113,
+    "ang_dev_media": 0.308170208647183,
+    "ang_dev_max": 1.250591366221613,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_133.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.43022231256890325,
+    "curvatura_max": 629.0,
+    "num_pixeles_carretera": 58230
+  },
+  {
+    "imagen": "NA_134.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 127,
+    "ang_dev_media": 0.2170312697957378,
+    "ang_dev_max": 0.763179598070729,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_134.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.002374521897655897,
+    "curvatura_max": 4.740464112299554,
+    "num_pixeles_carretera": 72329
+  },
+  {
+    "imagen": "NA_135.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 134,
+    "ang_dev_media": 0.15064233052608755,
+    "ang_dev_max": 0.6632029927060934,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_135.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.01423379902156946,
+    "curvatura_max": 66.11448404094219,
+    "num_pixeles_carretera": 74589
+  },
+  {
+    "imagen": "NA_136.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 40,
+    "ang_dev_media": 0.23717468773980763,
+    "ang_dev_max": 0.9440534255838493,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_136.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.09265246459392862,
+    "curvatura_max": 352.0,
+    "num_pixeles_carretera": 45360
+  },
+  {
+    "imagen": "NA_137.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 92,
+    "ang_dev_media": 0.19402365309457034,
+    "ang_dev_max": 0.9886204606006608,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_137.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.02018812688831943,
+    "curvatura_max": 102.75,
+    "num_pixeles_carretera": 59595
+  },
+  {
+    "imagen": "NA_138.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 144,
+    "ang_dev_media": 0.23929132279315818,
+    "ang_dev_max": 0.9827937232473287,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_138.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.004497816859813557,
+    "curvatura_max": 11.31370849898476,
+    "num_pixeles_carretera": 69667
+  },
+  {
+    "imagen": "NA_139.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 74,
+    "ang_dev_media": 0.2467513734300484,
+    "ang_dev_max": 1.7321714372155883,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_139.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0012458299095660175,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 52806
+  },
+  {
+    "imagen": "NA_14.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 233,
+    "ang_dev_media": 0.23274024702366644,
+    "ang_dev_max": 1.9460671496508537,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_14.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.17794711727068604,
+    "curvatura_max": 870.0,
+    "num_pixeles_carretera": 65839
+  },
+  {
+    "imagen": "NA_140.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 59,
+    "ang_dev_media": 0.1533144757907662,
+    "ang_dev_max": 0.8727952040643565,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_140.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.21343109659991902,
+    "curvatura_max": 577.0,
+    "num_pixeles_carretera": 50002
+  },
+  {
+    "imagen": "NA_141.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 80,
+    "ang_dev_media": 0.19608181622448695,
+    "ang_dev_max": 0.8376950364751927,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_141.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.09576806271608891,
+    "curvatura_max": 298.0,
+    "num_pixeles_carretera": 72037
+  },
+  {
+    "imagen": "NA_142.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 167,
+    "ang_dev_media": 0.16149171376622906,
+    "ang_dev_max": 1.1398572315306676,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_142.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.06110915164068238,
+    "curvatura_max": 115.0,
+    "num_pixeles_carretera": 83263
+  },
+  {
+    "imagen": "NA_143.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 257,
+    "ang_dev_media": 0.2103828265505136,
+    "ang_dev_max": 1.1016907748381985,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_143.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.07219040620952899,
+    "curvatura_max": 216.7282284336768,
+    "num_pixeles_carretera": 86942
+  },
+  {
+    "imagen": "NA_144.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 87,
+    "ang_dev_media": 0.2631923137451501,
+    "ang_dev_max": 1.2753401653115297,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_144.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.001867207024038912,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 75970
+  },
+  {
+    "imagen": "NA_145.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 64,
+    "ang_dev_media": 0.15728401756871663,
+    "ang_dev_max": 0.5357564762274833,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_145.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.01301506299761807,
+    "curvatura_max": 49.5,
+    "num_pixeles_carretera": 64519
+  },
+  {
+    "imagen": "NA_146.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 51,
+    "ang_dev_media": 0.20541971562827485,
+    "ang_dev_max": 1.4349480119226978,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_146.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.028700517489750974,
+    "curvatura_max": 112.0,
+    "num_pixeles_carretera": 67213
+  },
+  {
+    "imagen": "NA_147.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 50,
+    "ang_dev_media": 0.19289506869954018,
+    "ang_dev_max": 0.896268554600284,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_147.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.47219945796717366,
+    "curvatura_max": 1129.0,
+    "num_pixeles_carretera": 45888
+  },
+  {
+    "imagen": "NA_148.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 99,
+    "ang_dev_media": 0.23641501444414562,
+    "ang_dev_max": 1.588371415950923,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_148.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.03786697537443688,
+    "curvatura_max": 99.10253276279067,
+    "num_pixeles_carretera": 61345
+  },
+  {
+    "imagen": "NA_149.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 67,
+    "ang_dev_media": 0.0692828364799451,
+    "ang_dev_max": 0.719591595264828,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_149.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.002315331381714452,
+    "curvatura_max": 0.8221791819254639,
+    "num_pixeles_carretera": 53601
+  },
+  {
+    "imagen": "NA_15.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 365,
+    "ang_dev_media": 0.12128145652413622,
+    "ang_dev_max": 0.8908150588786627,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_15.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0026896588970376513,
+    "curvatura_max": 6.2755726830306084,
+    "num_pixeles_carretera": 134513
+  },
+  {
+    "imagen": "NA_150.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 234,
+    "ang_dev_media": 0.12261375235560973,
+    "ang_dev_max": 0.6877959520914532,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_150.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0015145022720861262,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 110803
+  },
+  {
+    "imagen": "NA_151.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 37,
+    "ang_dev_media": 0.4356933683830127,
+    "ang_dev_max": 1.7810322724026424,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_151.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0016661938985404886,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 57519
+  },
+  {
+    "imagen": "NA_152.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 50,
+    "ang_dev_media": 0.1136501851919864,
+    "ang_dev_max": 0.4864284774621437,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_152.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 1.5371694990870532,
+    "curvatura_max": 389.0,
+    "num_pixeles_carretera": 35875
+  },
+  {
+    "imagen": "NA_153.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 65,
+    "ang_dev_media": 0.19143674215113027,
+    "ang_dev_max": 1.0200031277914583,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_153.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.004788757484843789,
+    "curvatura_max": 12.0,
+    "num_pixeles_carretera": 44679
+  },
+  {
+    "imagen": "NA_154.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 100,
+    "ang_dev_media": 0.19585094763319652,
+    "ang_dev_max": 1.0278853959894665,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_154.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 1.3136306888474727,
+    "curvatura_max": 335.0,
+    "num_pixeles_carretera": 39661
+  },
+  {
+    "imagen": "NA_155.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 118,
+    "ang_dev_media": 0.2371656094312883,
+    "ang_dev_max": 0.7536627898689905,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_155.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.12924014382541296,
+    "curvatura_max": 549.0,
+    "num_pixeles_carretera": 51331
+  },
+  {
+    "imagen": "NA_156.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 159,
+    "ang_dev_media": 0.2287303503463109,
+    "ang_dev_max": 1.5533096980857124,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_156.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.014234298433402308,
+    "curvatura_max": 23.0,
+    "num_pixeles_carretera": 61081
+  },
+  {
+    "imagen": "NA_157.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 215,
+    "ang_dev_media": 0.2684482543599608,
+    "ang_dev_max": 1.3734007669450161,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_157.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.023617644161022633,
+    "curvatura_max": 96.52007563196373,
+    "num_pixeles_carretera": 90011
+  },
+  {
+    "imagen": "NA_158.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 170,
+    "ang_dev_media": 0.24621882902036224,
+    "ang_dev_max": 1.2259134156226157,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_158.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.006633639003906968,
+    "curvatura_max": 16.0,
+    "num_pixeles_carretera": 65417
+  },
+  {
+    "imagen": "NA_159.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 140,
+    "ang_dev_media": 0.17889881798883134,
+    "ang_dev_max": 0.9269223619413367,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_159.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.011917970437669146,
+    "curvatura_max": 33.36213422429686,
+    "num_pixeles_carretera": 56591
+  },
+  {
+    "imagen": "NA_16.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 130,
+    "ang_dev_media": 0.1289846146143659,
+    "ang_dev_max": 3.0906754328945336,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_16.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.4877265942981367,
+    "curvatura_max": 586.0,
+    "num_pixeles_carretera": 58349
+  },
+  {
+    "imagen": "NA_160.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 152,
+    "ang_dev_media": 0.16446113418805164,
+    "ang_dev_max": 0.8705193462622924,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_160.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0025307609120751064,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 67233
+  },
+  {
+    "imagen": "NA_161.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 49,
+    "ang_dev_media": 0.10414304221728714,
+    "ang_dev_max": 1.5526165117219186,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_161.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.04544658607924391,
+    "curvatura_max": 224.0,
+    "num_pixeles_carretera": 66617
+  },
+  {
+    "imagen": "NA_162.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 67,
+    "ang_dev_media": 0.06418576424689185,
+    "ang_dev_max": 0.5048635130578236,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_162.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.07396190524705647,
+    "curvatura_max": 281.0,
+    "num_pixeles_carretera": 61942
+  },
+  {
+    "imagen": "NA_163.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 41,
+    "ang_dev_media": 0.26258370399638187,
+    "ang_dev_max": 1.8589426870686,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_163.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.8101746847968441,
+    "curvatura_max": 340.0,
+    "num_pixeles_carretera": 37061
+  },
+  {
+    "imagen": "NA_164.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 45,
+    "ang_dev_media": 0.26883106890496705,
+    "ang_dev_max": 1.0750961601252147,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_164.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.033570770101876396,
+    "curvatura_max": 94.0,
+    "num_pixeles_carretera": 35672
+  },
+  {
+    "imagen": "NA_165.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 72,
+    "ang_dev_media": 0.17371441973650203,
+    "ang_dev_max": 1.2556590409049821,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_165.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.07013988119143515,
+    "curvatura_max": 181.0,
+    "num_pixeles_carretera": 48645
+  },
+  {
+    "imagen": "NA_166.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 144,
+    "ang_dev_media": 0.17106044894315756,
+    "ang_dev_max": 1.4815202025485794,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_166.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.002114863135500734,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 69273
+  },
+  {
+    "imagen": "NA_168.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 33,
+    "ang_dev_media": 0.2446728179584327,
+    "ang_dev_max": 1.0838970949836275,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_168.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.05976022412764709,
+    "curvatura_max": 561.0,
+    "num_pixeles_carretera": 122320
+  },
+  {
+    "imagen": "NA_169.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 43,
+    "ang_dev_media": 0.21144760232780876,
+    "ang_dev_max": 1.5886515719344487,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_169.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0008236602842188351,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 127458
+  },
+  {
+    "imagen": "NA_17.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 193,
+    "ang_dev_media": 0.25698554577410965,
+    "ang_dev_max": 1.2443931507479347,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_17.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.12113318431360628,
+    "curvatura_max": 344.0,
+    "num_pixeles_carretera": 62844
+  },
+  {
+    "imagen": "NA_170.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 60,
+    "ang_dev_media": 0.15477853649339912,
+    "ang_dev_max": 0.9031055825509595,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_170.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.03775285488521358,
+    "curvatura_max": 109.0,
+    "num_pixeles_carretera": 42157
+  },
+  {
+    "imagen": "NA_172.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 54,
+    "ang_dev_media": 0.17478966193191445,
+    "ang_dev_max": 0.8544966510625205,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_172.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.003091459155914788,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 59520
+  },
+  {
+    "imagen": "NA_173.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 56,
+    "ang_dev_media": 0.28374213217295496,
+    "ang_dev_max": 3.088700854724073,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_173.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.12966086577382294,
+    "curvatura_max": 570.0,
+    "num_pixeles_carretera": 45743
+  },
+  {
+    "imagen": "NA_174.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 63,
+    "ang_dev_media": 0.10680741313021186,
+    "ang_dev_max": 0.390554330737376,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_174.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.10449007443677714,
+    "curvatura_max": 205.0,
+    "num_pixeles_carretera": 61147
+  },
+  {
+    "imagen": "NA_175.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 57,
+    "ang_dev_media": 0.30132826808467467,
+    "ang_dev_max": 1.8384126315796578,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_175.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.12703120069468454,
+    "curvatura_max": 292.0,
+    "num_pixeles_carretera": 46807
+  },
+  {
+    "imagen": "NA_177.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 32,
+    "ang_dev_media": 0.2858308283594067,
+    "ang_dev_max": 1.6195381781048281,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_177.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.04642213363534432,
+    "curvatura_max": 109.0,
+    "num_pixeles_carretera": 41778
+  },
+  {
+    "imagen": "NA_178.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 23,
+    "ang_dev_media": 0.29405100925781263,
+    "ang_dev_max": 1.004396936649762,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_178.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.054657876400039176,
+    "curvatura_max": 166.52364696943192,
+    "num_pixeles_carretera": 37794
+  },
+  {
+    "imagen": "NA_18.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 84,
+    "ang_dev_media": 0.45939523262998705,
+    "ang_dev_max": 3.1010743011114466,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_18.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.003452940034071317,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 45187
+  },
+  {
+    "imagen": "NA_180.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 46,
+    "ang_dev_media": 0.6769895571371739,
+    "ang_dev_max": 3.1066418570591408,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_180.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.042429658617092546,
+    "curvatura_max": 39.0,
+    "num_pixeles_carretera": 46823
+  },
+  {
+    "imagen": "NA_182.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 70,
+    "ang_dev_media": 0.13961607193590111,
+    "ang_dev_max": 1.5707963267948966,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_182.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.009466274254702374,
+    "curvatura_max": 31.11269837220809,
+    "num_pixeles_carretera": 39434
+  },
+  {
+    "imagen": "NA_183.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 125,
+    "ang_dev_media": 0.24528457957765648,
+    "ang_dev_max": 1.359592071439942,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_183.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.020948769423616575,
+    "curvatura_max": 41.012193308819754,
+    "num_pixeles_carretera": 58120
+  },
+  {
+    "imagen": "NA_185.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 96,
+    "ang_dev_media": 0.22228040463203794,
+    "ang_dev_max": 0.8917910180963524,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_185.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.08819841451894907,
+    "curvatura_max": 101.82337649086284,
+    "num_pixeles_carretera": 57531
+  },
+  {
+    "imagen": "NA_186.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 47,
+    "ang_dev_media": 0.24577315334308303,
+    "ang_dev_max": 1.0121970114513346,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_186.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.027373111776619028,
+    "curvatura_max": 40.69643719049617,
+    "num_pixeles_carretera": 43098
+  },
+  {
+    "imagen": "NA_187.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 51,
+    "ang_dev_media": 0.23860567144832007,
+    "ang_dev_max": 1.1680489260720783,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_187.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.21560811415977904,
+    "curvatura_max": 295.5,
+    "num_pixeles_carretera": 50016
+  },
+  {
+    "imagen": "NA_189.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 165,
+    "ang_dev_media": 0.12880746612515462,
+    "ang_dev_max": 1.1312174354721805,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_189.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0020270499847382657,
+    "curvatura_max": 0.26257271971127627,
+    "num_pixeles_carretera": 68956
+  },
+  {
+    "imagen": "NA_19.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 121,
+    "ang_dev_media": 0.17430453791555334,
+    "ang_dev_max": 1.4038889092114255,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_19.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.5413882069281131,
+    "curvatura_max": 390.0,
+    "num_pixeles_carretera": 47571
+  },
+  {
+    "imagen": "NA_190.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 51,
+    "ang_dev_media": 0.2816331911445614,
+    "ang_dev_max": 1.4914605601761899,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_190.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0017278334012381265,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 69457
+  },
+  {
+    "imagen": "NA_191.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 103,
+    "ang_dev_media": 0.13956930771353906,
+    "ang_dev_max": 1.0111127129499407,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_191.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.09884089570923742,
+    "curvatura_max": 312.0,
+    "num_pixeles_carretera": 44529
+  },
+  {
+    "imagen": "NA_192.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 317,
+    "ang_dev_media": 0.18619133047715125,
+    "ang_dev_max": 1.05022380716827,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_192.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0009044740709389779,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 106460
+  },
+  {
+    "imagen": "NA_195.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 94,
+    "ang_dev_media": 0.18952448001017458,
+    "ang_dev_max": 0.7699140679930361,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_195.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.13248033589462183,
+    "curvatura_max": 355.0,
+    "num_pixeles_carretera": 62717
+  },
+  {
+    "imagen": "NA_196.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 78,
+    "ang_dev_media": 0.18069319498920844,
+    "ang_dev_max": 1.0175020014726037,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_196.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.20862472686350306,
+    "curvatura_max": 365.0,
+    "num_pixeles_carretera": 50065
+  },
+  {
+    "imagen": "NA_197.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 140,
+    "ang_dev_media": 0.1439664804431673,
+    "ang_dev_max": 0.9475969968608311,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_197.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.07102641565453534,
+    "curvatura_max": 146.0,
+    "num_pixeles_carretera": 57044
+  },
+  {
+    "imagen": "NA_198.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 57,
+    "ang_dev_media": 0.16001561581413778,
+    "ang_dev_max": 0.7583777142101837,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_198.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.34163011837626395,
+    "curvatura_max": 385.0,
+    "num_pixeles_carretera": 43595
+  },
+  {
+    "imagen": "NA_199.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 197,
+    "ang_dev_media": 0.23394127585823657,
+    "ang_dev_max": 1.2617077759379773,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_199.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.2794429905609366,
+    "curvatura_max": 197.28279195104673,
+    "num_pixeles_carretera": 80291
+  },
+  {
+    "imagen": "NA_2.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 135,
+    "ang_dev_media": 0.12371598541353974,
+    "ang_dev_max": 0.8958226331208508,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_2.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.01596483573083671,
+    "curvatura_max": 34.0,
+    "num_pixeles_carretera": 57810
+  },
+  {
+    "imagen": "NA_20.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 177,
+    "ang_dev_media": 0.15181549693481503,
+    "ang_dev_max": 0.8552145756097955,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_20.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.003221288874082349,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 86616
+  },
+  {
+    "imagen": "NA_200.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 185,
+    "ang_dev_media": 0.24978481476707032,
+    "ang_dev_max": 1.9576720445259248,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_200.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.019664847844190612,
+    "curvatura_max": 69.25,
+    "num_pixeles_carretera": 78565
+  },
+  {
+    "imagen": "NA_201.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 192,
+    "ang_dev_media": 0.13551820136654216,
+    "ang_dev_max": 0.8556471515577244,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_201.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.020134226853858895,
+    "curvatura_max": 100.25,
+    "num_pixeles_carretera": 78975
+  },
+  {
+    "imagen": "NA_202.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 58,
+    "ang_dev_media": 0.15864202659955925,
+    "ang_dev_max": 0.4519674133935778,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_202.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.05222163752512395,
+    "curvatura_max": 71.06423150924802,
+    "num_pixeles_carretera": 47702
+  },
+  {
+    "imagen": "NA_203.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 61,
+    "ang_dev_media": 0.18974463424610502,
+    "ang_dev_max": 1.7472847243147127,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_203.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.3975487343284909,
+    "curvatura_max": 859.0,
+    "num_pixeles_carretera": 41398
+  },
+  {
+    "imagen": "NA_204.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 130,
+    "ang_dev_media": 0.2759709836251004,
+    "ang_dev_max": 1.8195901473332396,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_204.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.018357876482652084,
+    "curvatura_max": 40.0,
+    "num_pixeles_carretera": 69565
+  },
+  {
+    "imagen": "NA_207.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 194,
+    "ang_dev_media": 0.19979005145079518,
+    "ang_dev_max": 1.9880637188671813,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_207.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0022380341269248997,
+    "curvatura_max": 0.5687316317590739,
+    "num_pixeles_carretera": 85637
+  },
+  {
+    "imagen": "NA_209.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 162,
+    "ang_dev_media": 0.08867749448667663,
+    "ang_dev_max": 1.6551030593211031,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_209.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.06151882194708997,
+    "curvatura_max": 375.0,
+    "num_pixeles_carretera": 78445
+  },
+  {
+    "imagen": "NA_21.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 137,
+    "ang_dev_media": 0.12246273345252974,
+    "ang_dev_max": 1.5254580886181186,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_21.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.004279920863657905,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 72187
+  },
+  {
+    "imagen": "NA_210.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 184,
+    "ang_dev_media": 0.06306038565932824,
+    "ang_dev_max": 0.22148728327480205,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_210.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.010533948450178524,
+    "curvatura_max": 42.603183566489484,
+    "num_pixeles_carretera": 83330
+  },
+  {
+    "imagen": "NA_212.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 359,
+    "ang_dev_media": 0.16762483229694491,
+    "ang_dev_max": 0.980175928180012,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_212.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0015337216112859806,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 112487
+  },
+  {
+    "imagen": "NA_214.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 40,
+    "ang_dev_media": 0.26389763565602553,
+    "ang_dev_max": 1.8384126315796578,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_214.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.03891191690542232,
+    "curvatura_max": 113.49063838044087,
+    "num_pixeles_carretera": 40543
+  },
+  {
+    "imagen": "NA_215.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 51,
+    "ang_dev_media": 0.20343900738156634,
+    "ang_dev_max": 1.978508411806998,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_215.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.15722365765551027,
+    "curvatura_max": 526.0,
+    "num_pixeles_carretera": 34180
+  },
+  {
+    "imagen": "NA_216.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 25,
+    "ang_dev_media": 0.20227746309726405,
+    "ang_dev_max": 1.0342945341985548,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_216.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.07911294229735555,
+    "curvatura_max": 169.0,
+    "num_pixeles_carretera": 29238
+  },
+  {
+    "imagen": "NA_217.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 50,
+    "ang_dev_media": 0.27673128181591283,
+    "ang_dev_max": 0.9944679526566214,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_217.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.017964228502189095,
+    "curvatura_max": 23.5,
+    "num_pixeles_carretera": 45862
+  },
+  {
+    "imagen": "NA_218.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 46,
+    "ang_dev_media": 0.3503953242502684,
+    "ang_dev_max": 2.087866128848966,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_218.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.30154519872202484,
+    "curvatura_max": 344.0,
+    "num_pixeles_carretera": 45484
+  },
+  {
+    "imagen": "NA_219.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 39,
+    "ang_dev_media": 0.2577434255433755,
+    "ang_dev_max": 1.3626633895124982,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_219.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.08734036159391134,
+    "curvatura_max": 96.0,
+    "num_pixeles_carretera": 40114
+  },
+  {
+    "imagen": "NA_22.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 251,
+    "ang_dev_media": 0.1657092727694582,
+    "ang_dev_max": 1.0982241778599011,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_22.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.33304024045342956,
+    "curvatura_max": 318.5516049245396,
+    "num_pixeles_carretera": 67751
+  },
+  {
+    "imagen": "NA_220.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 19,
+    "ang_dev_media": 0.27041125085619955,
+    "ang_dev_max": 0.9545302528819137,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_220.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.007895141278559592,
+    "curvatura_max": 20.25,
+    "num_pixeles_carretera": 43222
+  },
+  {
+    "imagen": "NA_224.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 19,
+    "ang_dev_media": 0.4619046087202453,
+    "ang_dev_max": 1.2555008947240882,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_224.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.08632361676495212,
+    "curvatura_max": 228.0,
+    "num_pixeles_carretera": 43082
+  },
+  {
+    "imagen": "NA_23.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 88,
+    "ang_dev_media": 0.25015242553746253,
+    "ang_dev_max": 3.110352820159525,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_23.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.001720270813288505,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 61958
+  },
+  {
+    "imagen": "NA_230.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 31,
+    "ang_dev_media": 0.5102517519642746,
+    "ang_dev_max": 3.1227269675681226,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_230.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.003229136510852356,
+    "curvatura_max": 1.885732068636385,
+    "num_pixeles_carretera": 50772
+  },
+  {
+    "imagen": "NA_232.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 9,
+    "ang_dev_media": 0.29593473245547136,
+    "ang_dev_max": 1.1233101988850862,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_232.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.008223909451976314,
+    "curvatura_max": 15.5,
+    "num_pixeles_carretera": 31321
+  },
+  {
+    "imagen": "NA_234.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 36,
+    "ang_dev_media": 0.4277199062366749,
+    "ang_dev_max": 2.021452044268787,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_234.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0042309104650933484,
+    "curvatura_max": 0.6070910941032025,
+    "num_pixeles_carretera": 49828
+  },
+  {
+    "imagen": "NA_235.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 55,
+    "ang_dev_media": 0.2995817066840513,
+    "ang_dev_max": 1.3848173293440524,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_235.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.003547454319796079,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 63497
+  },
+  {
+    "imagen": "NA_236.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 36,
+    "ang_dev_media": 0.29151264297562685,
+    "ang_dev_max": 0.9841827949825692,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_236.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.041246852058205975,
+    "curvatura_max": 202.0,
+    "num_pixeles_carretera": 67439
+  },
+  {
+    "imagen": "NA_237.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 38,
+    "ang_dev_media": 0.18324345393103356,
+    "ang_dev_max": 0.8478169733934058,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_237.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.004983960715474261,
+    "curvatura_max": 8.127053586632735,
+    "num_pixeles_carretera": 58196
+  },
+  {
+    "imagen": "NA_24.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 115,
+    "ang_dev_media": 0.14184985160830435,
+    "ang_dev_max": 1.7187599847717143,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_24.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0019296010846962949,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 80433
+  },
+  {
+    "imagen": "NA_25.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 68,
+    "ang_dev_media": 0.19600115808273835,
+    "ang_dev_max": 0.886041413165553,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_25.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.10154603656078953,
+    "curvatura_max": 167.0,
+    "num_pixeles_carretera": 52305
+  },
+  {
+    "imagen": "NA_254.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 332,
+    "ang_dev_media": 0.12282887567938869,
+    "ang_dev_max": 0.6884439029616942,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_254.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0035593130489270297,
+    "curvatura_max": 22.897336089597847,
+    "num_pixeles_carretera": 108238
+  },
+  {
+    "imagen": "NA_26.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 110,
+    "ang_dev_media": 0.10616620356686231,
+    "ang_dev_max": 0.6558596522586924,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_26.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.06934632300779167,
+    "curvatura_max": 293.0,
+    "num_pixeles_carretera": 86601
+  },
+  {
+    "imagen": "NA_263.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 24,
+    "ang_dev_media": 0.3734505294665976,
+    "ang_dev_max": 1.0088566420299276,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_263.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.062154985514752445,
+    "curvatura_max": 333.7544007200504,
+    "num_pixeles_carretera": 49631
+  },
+  {
+    "imagen": "NA_269.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 73,
+    "ang_dev_media": 0.20327035766377713,
+    "ang_dev_max": 1.094536773914034,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_269.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0033773393774129894,
+    "curvatura_max": 2.5,
+    "num_pixeles_carretera": 62947
+  },
+  {
+    "imagen": "NA_27.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 173,
+    "ang_dev_media": 0.09974941399312223,
+    "ang_dev_max": 0.7203290147694106,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_27.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.08295318209890551,
+    "curvatura_max": 518.0,
+    "num_pixeles_carretera": 85242
+  },
+  {
+    "imagen": "NA_28.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 218,
+    "ang_dev_media": 0.08136672005203323,
+    "ang_dev_max": 0.36044052666923365,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_28.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.349880708109351,
+    "curvatura_max": 256.32620818012344,
+    "num_pixeles_carretera": 84738
+  },
+  {
+    "imagen": "NA_29.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 140,
+    "ang_dev_media": 0.2003537677570675,
+    "ang_dev_max": 1.631448742714114,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_29.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.020466584686227494,
+    "curvatura_max": 82.37794000823278,
+    "num_pixeles_carretera": 97137
+  },
+  {
+    "imagen": "NA_3.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 81,
+    "ang_dev_media": 0.23155488812841424,
+    "ang_dev_max": 1.0175020014726037,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_3.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.05033309415165126,
+    "curvatura_max": 148.0,
+    "num_pixeles_carretera": 46400
+  },
+  {
+    "imagen": "NA_30.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 141,
+    "ang_dev_media": 0.16156678554723003,
+    "ang_dev_max": 1.4926977731376923,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_30.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.05184997741748675,
+    "curvatura_max": 215.0,
+    "num_pixeles_carretera": 85620
+  },
+  {
+    "imagen": "NA_31.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 126,
+    "ang_dev_media": 0.09061766989225774,
+    "ang_dev_max": 0.7091497774719522,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_31.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.04206395797335335,
+    "curvatura_max": 71.4177848998413,
+    "num_pixeles_carretera": 79959
+  },
+  {
+    "imagen": "NA_315.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 58,
+    "ang_dev_media": 0.2628557638056542,
+    "ang_dev_max": 0.7559706870233063,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_315.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.12534487649516543,
+    "curvatura_max": 476.0,
+    "num_pixeles_carretera": 64327
+  },
+  {
+    "imagen": "NA_32.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 114,
+    "ang_dev_media": 0.1243621915427236,
+    "ang_dev_max": 1.652248371100768,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_32.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.04678826670893746,
+    "curvatura_max": 193.0,
+    "num_pixeles_carretera": 78116
+  },
+  {
+    "imagen": "NA_33.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 96,
+    "ang_dev_media": 0.3371144682747711,
+    "ang_dev_max": 3.128170640849702,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_33.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0012287454746399656,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 85844
+  },
+  {
+    "imagen": "NA_332.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 137,
+    "ang_dev_media": 0.17466156248197673,
+    "ang_dev_max": 0.8589494538859883,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_332.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.018975807056027114,
+    "curvatura_max": 70.71067811865474,
+    "num_pixeles_carretera": 71514
+  },
+  {
+    "imagen": "NA_34.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 127,
+    "ang_dev_media": 0.10042622046855104,
+    "ang_dev_max": 1.67421516552064,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_34.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.053702754612306745,
+    "curvatura_max": 74.59976541518076,
+    "num_pixeles_carretera": 71262
+  },
+  {
+    "imagen": "NA_35.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 177,
+    "ang_dev_media": 0.12291966040025444,
+    "ang_dev_max": 1.5451609182732193,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_35.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.004177222560288251,
+    "curvatura_max": 18.56155300614687,
+    "num_pixeles_carretera": 82552
+  },
+  {
+    "imagen": "NA_36.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 122,
+    "ang_dev_media": 0.10866089793824975,
+    "ang_dev_max": 0.8712084280939507,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_36.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.05783396755309897,
+    "curvatura_max": 291.0,
+    "num_pixeles_carretera": 90166
+  },
+  {
+    "imagen": "NA_37.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 137,
+    "ang_dev_media": 0.23898555671030414,
+    "ang_dev_max": 3.0106569242831354,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_37.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.02280866598595798,
+    "curvatura_max": 51.26524163602469,
+    "num_pixeles_carretera": 72146
+  },
+  {
+    "imagen": "NA_38.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 129,
+    "ang_dev_media": 0.35357411065120736,
+    "ang_dev_max": 1.9391452482038591,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_38.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0048238915051502665,
+    "curvatura_max": 20.30349723569809,
+    "num_pixeles_carretera": 64153
+  },
+  {
+    "imagen": "NA_39.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 60,
+    "ang_dev_media": 0.2997567826782352,
+    "ang_dev_max": 1.9400224922621216,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_39.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 1.4731557726197266,
+    "curvatura_max": 308.2985565973347,
+    "num_pixeles_carretera": 40696
+  },
+  {
+    "imagen": "NA_4.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 120,
+    "ang_dev_media": 0.24429494267677698,
+    "ang_dev_max": 1.8595760420737184,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_4.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0034246215501298758,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 58651
+  },
+  {
+    "imagen": "NA_40.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 138,
+    "ang_dev_media": 0.18440456602467206,
+    "ang_dev_max": 1.596314159149805,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_40.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0010400600808744098,
+    "curvatura_max": 0.5,
+    "num_pixeles_carretera": 91846
+  },
+  {
+    "imagen": "NA_41.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 102,
+    "ang_dev_media": 0.20795545744612096,
+    "ang_dev_max": 1.380421714769458,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_41.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.044808290897409266,
+    "curvatura_max": 210.0,
+    "num_pixeles_carretera": 73101
+  },
+  {
+    "imagen": "NA_42.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 128,
+    "ang_dev_media": 0.24129661981806086,
+    "ang_dev_max": 3.1314919870044715,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_42.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0010724407343129783,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 94558
+  },
+  {
+    "imagen": "NA_43.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 82,
+    "ang_dev_media": 0.17170846623950084,
+    "ang_dev_max": 1.6733761792131912,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_43.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.01313162536786947,
+    "curvatura_max": 42.77996026178612,
+    "num_pixeles_carretera": 53222
+  },
+  {
+    "imagen": "NA_433.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 74,
+    "ang_dev_media": 0.4266516608934972,
+    "ang_dev_max": 1.7687644752033043,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_433.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.001336209629232547,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 97466
+  },
+  {
+    "imagen": "NA_44.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 158,
+    "ang_dev_media": 0.2249196808621005,
+    "ang_dev_max": 0.9485032959427855,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_44.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0033553992643850943,
+    "curvatura_max": 8.48528137423857,
+    "num_pixeles_carretera": 85720
+  },
+  {
+    "imagen": "NA_45.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 142,
+    "ang_dev_media": 0.059864773677695354,
+    "ang_dev_max": 0.36658674973694083,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_45.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.06372726335806381,
+    "curvatura_max": 120.0,
+    "num_pixeles_carretera": 90898
+  },
+  {
+    "imagen": "NA_46.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 119,
+    "ang_dev_media": 0.26565157151742574,
+    "ang_dev_max": 1.7764243074953336,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_46.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.08347201284019945,
+    "curvatura_max": 163.0,
+    "num_pixeles_carretera": 80209
+  },
+  {
+    "imagen": "NA_47.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 39,
+    "ang_dev_media": 0.28243988868619085,
+    "ang_dev_max": 1.6680495250464622,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_47.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.16312406895888076,
+    "curvatura_max": 268.0,
+    "num_pixeles_carretera": 56405
+  },
+  {
+    "imagen": "NA_48.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 146,
+    "ang_dev_media": 0.20593489766383805,
+    "ang_dev_max": 1.8317008333366713,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_48.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.11744043068192579,
+    "curvatura_max": 480.0,
+    "num_pixeles_carretera": 67366
+  },
+  {
+    "imagen": "NA_49.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 118,
+    "ang_dev_media": 0.12842096411553627,
+    "ang_dev_max": 1.619796361465105,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_49.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.006108401590723354,
+    "curvatura_max": 24.5,
+    "num_pixeles_carretera": 66713
+  },
+  {
+    "imagen": "NA_492.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 8,
+    "ang_dev_media": 0.02062487241896349,
+    "ang_dev_max": 0.03771795246686427,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_492.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.12067270703886152,
+    "curvatura_max": 475.0,
+    "num_pixeles_carretera": 32175
+  },
+  {
+    "imagen": "NA_5.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 221,
+    "ang_dev_media": 0.14515340902376517,
+    "ang_dev_max": 0.5689934866605579,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_5.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.32803592667581705,
+    "curvatura_max": 600.0,
+    "num_pixeles_carretera": 87402
+  },
+  {
+    "imagen": "NA_50.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 164,
+    "ang_dev_media": 0.19308555718692533,
+    "ang_dev_max": 1.7782925532300995,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_50.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.16820159874724508,
+    "curvatura_max": 395.0,
+    "num_pixeles_carretera": 91682
+  },
+  {
+    "imagen": "NA_51.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 137,
+    "ang_dev_media": 0.2252280899247167,
+    "ang_dev_max": 1.6499953977643482,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_51.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0015877508609364046,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 98547
+  },
+  {
+    "imagen": "NA_515.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 44,
+    "ang_dev_media": 0.2705201825067836,
+    "ang_dev_max": 1.1073008206144248,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_515.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.10802301437256685,
+    "curvatura_max": 311.0,
+    "num_pixeles_carretera": 43381
+  },
+  {
+    "imagen": "NA_52.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 69,
+    "ang_dev_media": 0.4289209626983591,
+    "ang_dev_max": 1.9700334114469102,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_52.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.003464465573726504,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 63905
+  },
+  {
+    "imagen": "NA_53.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 80,
+    "ang_dev_media": 0.4747754632474317,
+    "ang_dev_max": 3.060101585220032,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_53.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.33868959900737144,
+    "curvatura_max": 564.0,
+    "num_pixeles_carretera": 61648
+  },
+  {
+    "imagen": "NA_54.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 67,
+    "ang_dev_media": 0.3484395517108028,
+    "ang_dev_max": 1.439411571071111,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_54.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0031395813368066826,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 58289
+  },
+  {
+    "imagen": "NA_55.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 82,
+    "ang_dev_media": 0.23452620980350633,
+    "ang_dev_max": 1.3980334203848086,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_55.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.15491437591567364,
+    "curvatura_max": 592.0,
+    "num_pixeles_carretera": 54128
+  },
+  {
+    "imagen": "NA_56.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 108,
+    "ang_dev_media": 0.17504879650286428,
+    "ang_dev_max": 1.0353069427016584,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_56.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.004294193379915269,
+    "curvatura_max": 0.5,
+    "num_pixeles_carretera": 53863
+  },
+  {
+    "imagen": "NA_57.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 146,
+    "ang_dev_media": 0.25995650567855033,
+    "ang_dev_max": 1.6786617246057798,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_57.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0024631669183809647,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 87860
+  },
+  {
+    "imagen": "NA_58.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 102,
+    "ang_dev_media": 0.2557832394625759,
+    "ang_dev_max": 3.1303571713318306,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_58.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0032328729613017595,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 53755
+  },
+  {
+    "imagen": "NA_59.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 149,
+    "ang_dev_media": 0.2107011694252185,
+    "ang_dev_max": 1.27484969755856,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_59.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0029527679014747714,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 62093
+  },
+  {
+    "imagen": "NA_6.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 155,
+    "ang_dev_media": 0.35792062292209315,
+    "ang_dev_max": 2.356194490192345,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_6.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.001142988682299959,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 84988
+  },
+  {
+    "imagen": "NA_60.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 198,
+    "ang_dev_media": 0.22214391234945427,
+    "ang_dev_max": 1.8814114379972207,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_60.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0015981848610747752,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 82167
+  },
+  {
+    "imagen": "NA_61.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 121,
+    "ang_dev_media": 0.20976081441798836,
+    "ang_dev_max": 1.4247916153991325,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_61.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.11760533994221375,
+    "curvatura_max": 271.0,
+    "num_pixeles_carretera": 57122
+  },
+  {
+    "imagen": "NA_62.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 418,
+    "ang_dev_media": 0.21657347853209705,
+    "ang_dev_max": 1.9540687472241443,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_62.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0009233324055318587,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 127951
+  },
+  {
+    "imagen": "NA_63.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 21,
+    "ang_dev_media": 0.24394329678650176,
+    "ang_dev_max": 0.7434060561760787,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_63.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.00574169658676282,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 35112
+  },
+  {
+    "imagen": "NA_64.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 108,
+    "ang_dev_media": 0.25194168157176233,
+    "ang_dev_max": 1.2670886288191854,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_64.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0017711578236205509,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 72036
+  },
+  {
+    "imagen": "NA_65.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 228,
+    "ang_dev_media": 0.17209697509132377,
+    "ang_dev_max": 0.8960553845713441,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_65.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.001263472501571276,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 94387
+  },
+  {
+    "imagen": "NA_66.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 138,
+    "ang_dev_media": 0.289599810018924,
+    "ang_dev_max": 2.391145286722997,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_66.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.06554918857780793,
+    "curvatura_max": 80.0,
+    "num_pixeles_carretera": 75024
+  },
+  {
+    "imagen": "NA_67.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 336,
+    "ang_dev_media": 0.1362048646002097,
+    "ang_dev_max": 0.42291475847133686,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_67.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.00261409832705639,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 109012
+  },
+  {
+    "imagen": "NA_68.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 21,
+    "ang_dev_media": 0.3712935167922613,
+    "ang_dev_max": 1.8782425462921672,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_68.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.005035842029459413,
+    "curvatura_max": 2.82842712474619,
+    "num_pixeles_carretera": 51174
+  },
+  {
+    "imagen": "NA_69.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 193,
+    "ang_dev_media": 0.15787514845609588,
+    "ang_dev_max": 0.9937537007228201,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_69.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0013815164030650344,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 103785
+  },
+  {
+    "imagen": "NA_7.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 108,
+    "ang_dev_media": 0.10865796180517194,
+    "ang_dev_max": 1.768191886644777,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_7.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.08050313667462099,
+    "curvatura_max": 225.0,
+    "num_pixeles_carretera": 67626
+  },
+  {
+    "imagen": "NA_70.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 66,
+    "ang_dev_media": 0.1600428843722693,
+    "ang_dev_max": 0.694395458246472,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_70.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0070275670134292735,
+    "curvatura_max": 4.203807797699604,
+    "num_pixeles_carretera": 55558
+  },
+  {
+    "imagen": "NA_71.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 47,
+    "ang_dev_media": 0.23411378401618824,
+    "ang_dev_max": 0.8319353296838115,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_71.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0016770039922498169,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 74045
+  },
+  {
+    "imagen": "NA_72.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 97,
+    "ang_dev_media": 0.12142956891480157,
+    "ang_dev_max": 0.6572650814085037,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_72.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.002007676864647645,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 92055
+  },
+  {
+    "imagen": "NA_73.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 277,
+    "ang_dev_media": 0.14953987443445085,
+    "ang_dev_max": 0.5526612566058526,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_73.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0018989304285818454,
+    "curvatura_max": 1.0408611819065978,
+    "num_pixeles_carretera": 99300
+  },
+  {
+    "imagen": "NA_74.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 72,
+    "ang_dev_media": 0.07317892161151468,
+    "ang_dev_max": 0.33823504478430877,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_74.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0030672423458081087,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 65189
+  },
+  {
+    "imagen": "NA_75.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 253,
+    "ang_dev_media": 0.0997796643977865,
+    "ang_dev_max": 0.38336079371778986,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_75.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.25255457075492027,
+    "curvatura_max": 512.0,
+    "num_pixeles_carretera": 85246
+  },
+  {
+    "imagen": "NA_76.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 24,
+    "ang_dev_media": 0.20711302432308412,
+    "ang_dev_max": 1.2861034568347938,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_76.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.07915174264278807,
+    "curvatura_max": 360.6244584051392,
+    "num_pixeles_carretera": 49142
+  },
+  {
+    "imagen": "NA_77.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 111,
+    "ang_dev_media": 0.18259214912940835,
+    "ang_dev_max": 1.0455517583990774,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_77.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0018198403061677733,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 57933
+  },
+  {
+    "imagen": "NA_78.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 100,
+    "ang_dev_media": 0.13534341342790643,
+    "ang_dev_max": 0.5915175275608062,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_78.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.00220923959092339,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 63523
+  },
+  {
+    "imagen": "NA_79.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 145,
+    "ang_dev_media": 0.16380537323194885,
+    "ang_dev_max": 1.569145618488986,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_79.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.03668354914426524,
+    "curvatura_max": 148.49242404917496,
+    "num_pixeles_carretera": 50160
+  },
+  {
+    "imagen": "NA_8.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 64,
+    "ang_dev_media": 0.27077721838913016,
+    "ang_dev_max": 3.13128374044355,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_8.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.001904623208432187,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 67259
+  },
+  {
+    "imagen": "NA_80.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 291,
+    "ang_dev_media": 0.1729274216164236,
+    "ang_dev_max": 1.3788572424394072,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_80.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0013467828879809066,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 98567
+  },
+  {
+    "imagen": "NA_81.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 123,
+    "ang_dev_media": 0.1714163271598967,
+    "ang_dev_max": 1.458369195964707,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_81.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0024217159250979584,
+    "curvatura_max": 0.5,
+    "num_pixeles_carretera": 68921
+  },
+  {
+    "imagen": "NA_814.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 108,
+    "ang_dev_media": 0.13963797119779325,
+    "ang_dev_max": 0.8170824263354106,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_814.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.11575589437376187,
+    "curvatura_max": 388.0,
+    "num_pixeles_carretera": 57684
+  },
+  {
+    "imagen": "NA_82.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 130,
+    "ang_dev_media": 0.09350252850642615,
+    "ang_dev_max": 0.5300490520003782,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_82.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.5232095057166165,
+    "curvatura_max": 547.0,
+    "num_pixeles_carretera": 34659
+  },
+  {
+    "imagen": "NA_83.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 200,
+    "ang_dev_media": 0.15096319283459475,
+    "ang_dev_max": 1.610491775949213,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_83.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.056665047478559015,
+    "curvatura_max": 82.02438661763951,
+    "num_pixeles_carretera": 70609
+  },
+  {
+    "imagen": "NA_84.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 245,
+    "ang_dev_media": 0.20726647526484507,
+    "ang_dev_max": 1.1027886228685944,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_84.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0511319487036455,
+    "curvatura_max": 81.31727983645295,
+    "num_pixeles_carretera": 91956
+  },
+  {
+    "imagen": "NA_85.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 149,
+    "ang_dev_media": 0.1774560501955653,
+    "ang_dev_max": 0.974944813551609,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_85.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.14645107437932914,
+    "curvatura_max": 502.0,
+    "num_pixeles_carretera": 67651
+  },
+  {
+    "imagen": "NA_86.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 170,
+    "ang_dev_media": 0.20401557039013202,
+    "ang_dev_max": 1.3307878016695032,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_86.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.29186646519896564,
+    "curvatura_max": 557.0,
+    "num_pixeles_carretera": 63800
+  },
+  {
+    "imagen": "NA_87.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 264,
+    "ang_dev_media": 0.1151272157115957,
+    "ang_dev_max": 0.5266327277986549,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_87.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0070134427180446,
+    "curvatura_max": 24.74873734152916,
+    "num_pixeles_carretera": 89258
+  },
+  {
+    "imagen": "NA_88.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 127,
+    "ang_dev_media": 0.12572150826234796,
+    "ang_dev_max": 1.6847309022408172,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_88.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0033282517708328996,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 52986
+  },
+  {
+    "imagen": "NA_89.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 120,
+    "ang_dev_media": 0.20260804968935936,
+    "ang_dev_max": 2.3386524301349425,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_89.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.005332036242160474,
+    "curvatura_max": 36.76955262170047,
+    "num_pixeles_carretera": 77948
+  },
+  {
+    "imagen": "NA_892.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 194,
+    "ang_dev_media": 0.19701751885614727,
+    "ang_dev_max": 1.1236998874171595,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_892.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.014833621510613041,
+    "curvatura_max": 41.0,
+    "num_pixeles_carretera": 66391
+  },
+  {
+    "imagen": "NA_9.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 156,
+    "ang_dev_media": 0.13054331716567058,
+    "ang_dev_max": 1.6512673380603573,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_9.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.09370497803638114,
+    "curvatura_max": 127.27922061357854,
+    "num_pixeles_carretera": 70275
+  },
+  {
+    "imagen": "NA_90.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 94,
+    "ang_dev_media": 0.13530825673605268,
+    "ang_dev_max": 1.5707963267948966,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_90.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.01237553986517118,
+    "curvatura_max": 54.0,
+    "num_pixeles_carretera": 58795
+  },
+  {
+    "imagen": "NA_91.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 94,
+    "ang_dev_media": 0.2156863690116894,
+    "ang_dev_max": 1.5874614505088376,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_91.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.00813675238008375,
+    "curvatura_max": 36.75,
+    "num_pixeles_carretera": 63096
+  },
+  {
+    "imagen": "NA_92.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 152,
+    "ang_dev_media": 0.19088865491993207,
+    "ang_dev_max": 1.5886515719344487,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_92.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.006050525022496865,
+    "curvatura_max": 21.37680986489799,
+    "num_pixeles_carretera": 62076
+  },
+  {
+    "imagen": "NA_93.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 172,
+    "ang_dev_media": 0.21447036840964004,
+    "ang_dev_max": 1.2540421619419968,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_93.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0016868641125595911,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 61063
+  },
+  {
+    "imagen": "NA_94.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 134,
+    "ang_dev_media": 0.205678214205723,
+    "ang_dev_max": 1.1481843723811096,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_94.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0025710334605396805,
+    "curvatura_max": 0.5,
+    "num_pixeles_carretera": 55094
+  },
+  {
+    "imagen": "NA_95.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 103,
+    "ang_dev_media": 0.1660293649132308,
+    "ang_dev_max": 0.8046265624971554,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_95.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.05091674779757544,
+    "curvatura_max": 201.0,
+    "num_pixeles_carretera": 65410
+  },
+  {
+    "imagen": "NA_96.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 389,
+    "ang_dev_media": 0.15641074158429075,
+    "ang_dev_max": 0.9249717324511249,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_96.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.0021769365659402044,
+    "curvatura_max": 0.25,
+    "num_pixeles_carretera": 97177
+  },
+  {
+    "imagen": "NA_97.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 212,
+    "ang_dev_media": 0.06410109857424166,
+    "ang_dev_max": 0.3792976177465772,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_97.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.10155224795691527,
+    "curvatura_max": 201.0,
+    "num_pixeles_carretera": 59735
+  },
+  {
+    "imagen": "NA_98.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 341,
+    "ang_dev_media": 0.16158470200770975,
+    "ang_dev_max": 0.8177490573940336,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_98.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.5240676344705998,
+    "curvatura_max": 434.16356364854016,
+    "num_pixeles_carretera": 78173
+  },
+  {
+    "imagen": "NA_99.jpg",
+    "metodo": "clasico",
+    "num_segmentos": 211,
+    "ang_dev_media": 0.15762633196021955,
+    "ang_dev_max": 1.5503909961083586,
+    "curvatura_media": 0.0,
+    "curvatura_max": 0.0,
+    "num_pixeles_carretera": 0
+  },
+  {
+    "imagen": "NA_99.jpg",
+    "metodo": "segmentacion",
+    "num_segmentos": 0,
+    "ang_dev_media": 0.0,
+    "ang_dev_max": 0.0,
+    "curvatura_media": 0.05772463881983953,
+    "curvatura_max": 136.0,
+    "num_pixeles_carretera": 71682
+  },
+  {
     "imagen": "PE-16_137.jpg",
     "metodo": "clasico",
     "num_segmentos": 173,
