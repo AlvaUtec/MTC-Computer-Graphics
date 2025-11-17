@@ -347,6 +347,118 @@ plt.tight_layout()
 plt.savefig(os.path.join(OUT_DIR, "fase6_plots.png"), dpi=150)
 plt.close()
 
+# ---------------- 7.a) ANÁLISIS POR MODALIDAD ----------------
+print("7.a) Generando gráficas por MODALIDAD...")
+
+# detectar columna de modalidad en tramos o en joined (robusto)
+mod_col_tramos = find_column_by_candidates(list(tramos.columns), ["MODALIDAD","MODALITY","TIPO_ACCIDENTE","MOD"])
+mod_col_joined = find_column_by_candidates(list(joined.columns), ["MODALIDAD","MODALITY","TIPO_ACCIDENTE","MOD"])
+
+# Inicializar columna 'modalidad' en joined
+joined["modalidad"] = None
+
+# 1) si tramos contiene MODALIDAD -> mapear via index_right (sjoin_nearest dejó index_right)
+if mod_col_tramos is not None and "index_right" in joined.columns:
+    try:
+        # crear mapeo seguro (usar .get con int(index_right))
+        def map_modality(idx):
+            try:
+                if pd.isna(idx):
+                    return None
+                i = int(idx)
+                return tramos.at[i, mod_col_tramos]
+            except Exception:
+                return None
+        joined["modalidad"] = joined["index_right"].apply(map_modality)
+    except Exception:
+        joined["modalidad"] = None
+
+# 2) fallback: si joined ya trae MODALIDAD en alguna columna, usarla
+if joined["modalidad"].isnull().all() and mod_col_joined is not None:
+    joined["modalidad"] = joined[mod_col_joined].astype(str).replace("nan", None)
+
+# 3) fallback extra: si 'MODALIDAD' en acc (antes del join) puede haber sido copiada -> usarla directamente
+if joined["modalidad"].isnull().all() and "MODALIDAD" in joined.columns:
+    joined["modalidad"] = joined["MODALIDAD"].astype(str).replace("nan", None)
+
+# Normalizar strings
+joined["modalidad"] = joined["modalidad"].fillna("UNKNOWN").astype(str).str.upper().str.strip()
+
+# Filtrar solo registros con modalidad conocida (para gráficas)
+df_mod = joined.copy()
+if df_mod.shape[0] == 0:
+    print("   > No hay registros en 'joined' para analizar por modalidad.")
+else:
+    # Pivot: conteo por modalidad x tipo_tramo
+    pivot_mod = pd.crosstab(df_mod["modalidad"], df_mod["tipo_tramo"])
+    pivot_mod["total"] = pivot_mod.sum(axis=1)
+    pivot_mod = pivot_mod.sort_values("total", ascending=False)
+
+    # Guardar tabla resumen
+    pivot_mod.to_csv(os.path.join(OUT_DIR, "fase6_modalidad_counts_by_tipo.csv"))
+
+    # 1) Stacked bar: tipo_tramo por modalidad (top 20 modalidades)
+    top_mods = pivot_mod.head(20).drop(columns=["total"], errors="ignore")
+    fig, ax = plt.subplots(figsize=(12,7))
+    top_mods.plot(kind="bar", stacked=True, ax=ax)
+    ax.set_xlabel("Modalidad")
+    ax.set_ylabel("Conteo de accidentes (matched)")
+    ax.set_title("Distribución de tipo_tramo por modalidad (top 20 modalidades)")
+    plt.xticks(rotation=45, ha="right")
+    plt.tight_layout()
+    stacked_path = os.path.join(OUT_DIR, "fase6_modalidad_stacked.png")
+    plt.savefig(stacked_path, dpi=150)
+    plt.close()
+    print(f"   - Stacked bar guardada en: {stacked_path}")
+
+    # 2) Pie charts: para las N modalidades más frecuentes (N<=6)
+    N = 6
+    topN = pivot_mod.head(N).drop(columns=["total"], errors="ignore")
+    n = len(topN)
+    if n > 0:
+        cols = 2
+        rows = (n + cols - 1) // cols
+        fig, axes = plt.subplots(rows, cols, figsize=(8*cols, 5*rows))
+        axes = axes.flatten()
+        for i, (mod_name, row_counts) in enumerate(topN.iterrows()):
+            counts = row_counts.drop(labels=[c for c in ["total"] if c in row_counts.index], errors="ignore")
+            axes[i].pie(counts.values, labels=counts.index, autopct="%1.1f%%", startangle=90)
+            axes[i].set_title(f"{mod_name} (n={int(pivot_mod.loc[mod_name,'total'])})")
+        # desactivar ejes sobrantes
+        for j in range(i+1, len(axes)):
+            axes[j].axis("off")
+        plt.suptitle("Distribución tipo_tramo por modalidad (top {})".format(n))
+        plt.tight_layout(rect=[0,0,1,0.96])
+        pies_path = os.path.join(OUT_DIR, "fase6_modalidad_pies.png")
+        plt.savefig(pies_path, dpi=150)
+        plt.close()
+        print(f"   - Pie charts guardados en: {pies_path}")
+
+    # 3) Fatality rate por modalidad (ordenar por número de accidentes)
+    grp = df_mod.groupby("modalidad").agg(
+        accidentes_totales = ("FALLECIDO_BIN","size"),
+        fallecidos_totales = ("FALLECIDO_BIN","sum")
+    ).reset_index()
+    grp["fatality_rate"] = grp["fallecidos_totales"] / grp["accidentes_totales"].replace(0, np.nan)
+    grp = grp.sort_values("accidentes_totales", ascending=False)
+    grp.to_csv(os.path.join(OUT_DIR, "fase6_modalidad_metrics.csv"), index=False)
+
+    # Plot top 20 by accidentes
+    topN = grp.head(20)
+    fig, ax = plt.subplots(figsize=(12,6))
+    sns.barplot(data=topN, x="modalidad", y="fatality_rate", palette="muted", ax=ax)
+    ax.set_xticklabels(ax.get_xticklabels(), rotation=45, ha="right")
+    ax.set_ylabel("Tasa de mortalidad (fallecidos / accidentes)")
+    ax.set_title("Fatality rate por modalidad (top 20 por número de accidentes)")
+    plt.tight_layout()
+    death_path = os.path.join(OUT_DIR, "fase6_modalidad_fatality.png")
+    plt.savefig(death_path, dpi=150)
+    plt.close()
+    print(f"   - Fatality plot guardado en: {death_path}")
+
+print("7.a) Análisis por modalidad completado.")
+# --------------------------
+
 print("\n✅ Fase 6 completada correctamente.")
 print("   - outputs/fase6_metrics_by_tramo.csv")
 print("   - outputs/fase6_stats.txt")
