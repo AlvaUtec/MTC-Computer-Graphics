@@ -1,0 +1,104 @@
+================================================================================
+ANÁLISIS ESTADÍSTICO CON DATOS NORMALIZADOS POR FLUJO VEHICULAR
+================================================================================
+
+Nota: Se utilizaron 1394 accidentes con flujo vehicular válido (normalización activa).
+
+--------------------------------------------------------------------------------
+1) TASAS NORMALIZADAS POR TIPO DE TRAMO (por millón de vehículos)
+--------------------------------------------------------------------------------
+tipo_tramo  n_accidentes  n_fallecidos  flujo_total  tasa_fallecidos_por_millon
+     RECTO           911            94 6280777516.0                    0.014966
+ SEMICURVO           437            30 2997470483.0                    0.010008
+     CURVO            46             9  314576604.0                    0.028610
+
+--------------------------------------------------------------------------------
+2) CHI-CUADRADO (tipo_tramo vs fallecido) - CONTEOS ABSOLUTOS
+--------------------------------------------------------------------------------
+chi2 = 9.6194, p = 0.008150, dof = 2
+Nota: Este test usa conteos absolutos. Para análisis ajustado por flujo,
+      consultar la regresión logística con offset (más abajo).
+
+Contingency table (conteos):
+FALLECIDO_BIN    0   1
+tipo_tramo            
+CURVO           37   9
+RECTO          817  94
+SEMICURVO      407  30
+
+--------------------------------------------------------------------------------
+3) T-TEST (curvature_score: fallecido vs no-fallecido)
+--------------------------------------------------------------------------------
+t_stat = -1.3084448680800507, p = 0.19263905168899395
+Nota: curvature_score es una métrica geométrica del tramo, no del accidente.
+      Este test no se normaliza por flujo vehicular.
+
+================================================================================
+4) REGRESIÓN LOGÍSTICA - TRES MODELOS
+================================================================================
+
+--------------------------------------------------------------------------------
+MODELO 1: Sin ajuste por flujo vehicular (DATOS ABSOLUTOS)
+--------------------------------------------------------------------------------
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:          FALLECIDO_BIN   No. Observations:                 1394
+Model:                          Logit   Df Residuals:                     1391
+Method:                           MLE   Df Model:                            2
+Date:                Thu, 20 Nov 2025   Pseudo R-squ.:                 0.01674
+Time:                        12:07:39   Log-Likelihood:                -431.59
+converged:                       True   LL-Null:                       -438.94
+Covariance Type:            nonrobust   LLR p-value:                 0.0006428
+===================================================================================
+                      coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const              -2.0126      0.123    -16.390      0.000      -2.253      -1.772
+curvature_score    -2.2316      0.728     -3.065      0.002      -3.659      -0.804
+is_curvo            1.9837      0.532      3.725      0.000       0.940       3.027
+===================================================================================
+
+--------------------------------------------------------------------------------
+MODELO 2: Con OFFSET de log(flujo vehicular) (TASAS NORMALIZADAS)
+--------------------------------------------------------------------------------
+Este modelo ajusta por la exposición (volumen de tráfico).
+Los coeficientes representan el efecto sobre la TASA de fallecimientos,
+no sobre el conteo absoluto.
+--------------------------------------------------------------------------------
+Logit offset error: Singular matrix
+
+--------------------------------------------------------------------------------
+MODELO 3: Con log(flujo) como variable explicativa
+--------------------------------------------------------------------------------
+Este modelo trata el flujo como un predictor más.
+--------------------------------------------------------------------------------
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:          FALLECIDO_BIN   No. Observations:                 1394
+Model:                          Logit   Df Residuals:                     1390
+Method:                           MLE   Df Model:                            3
+Date:                Thu, 20 Nov 2025   Pseudo R-squ.:                 0.02397
+Time:                        12:07:39   Log-Likelihood:                -428.42
+converged:                       True   LL-Null:                       -438.94
+Covariance Type:            nonrobust   LLR p-value:                 0.0001032
+===================================================================================
+                      coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const             -20.9455      7.917     -2.646      0.008     -36.462      -5.429
+curvature_score    -2.1896      0.725     -3.021      0.003      -3.610      -0.769
+is_curvo            1.9739      0.532      3.710      0.000       0.931       3.017
+log_flujo           1.2022      0.502      2.394      0.017       0.218       2.186
+================================================================z`===================
+
+================================================================================
+INTERPRETACIÓN
+================================================================================
+- MODELO 1 (sin ajuste): Evalúa asociación con conteos absolutos de accidentes.
+  No controla por exposición (volumen de tráfico).
+
+- MODELO 2 (con offset): **RECOMENDADO para análisis normalizado**.
+  Ajusta por exposición vehicular usando offset. Los coeficientes miden el
+  efecto sobre la TASA de mortalidad por vehículo-kilómetro.
+
+- MODELO 3 (flujo como variable): Permite ver si mayor flujo vehicular
+  está asociado con mayor/menor mortalidad, controlando por geometría.
+================================================================================

@@ -1,6 +1,6 @@
 import geopandas as gpd
 
-vias_path = "red_vial_nacional.geojson"
+vias_path = "../../data/red_vial_nacional.geojson"
 vias = gpd.read_file(vias_path)
 
 print("🧩 Columnas del GeoJSON:")
